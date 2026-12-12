@@ -1,0 +1,1859 @@
+Archive member included to satisfy reference by file (symbol)
+
+/usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(class_type_info.o)
+                              build_l4d2/smsdk_ext.o (vtable for __cxxabiv1::__class_type_info)
+/usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(del_ops.o)
+                              /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(class_type_info.o) (operator delete(void*, unsigned int))
+/usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_catch.o)
+                              build_l4d2/detours.o (__cxa_begin_catch)
+/usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_globals.o)
+                              /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_catch.o) (__cxa_get_globals_fast)
+/usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+                              build_l4d2/detours.o (__gxx_personality_v0)
+/usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o)
+                              /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o) (__cxxabiv1::__terminate(void (*)()))
+/usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_throw.o)
+                              /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o) (__cxa_throw)
+/usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_unex_handler.o)
+                              /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o) (__cxxabiv1::__unexpected_handler)
+/usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(si_class_type_info.o)
+                              build_l4d2/defibfix.o (vtable for __cxxabiv1::__si_class_type_info)
+/usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(tinfo.o)
+                              /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(class_type_info.o) (std::type_info::~type_info())
+/usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vmi_class_type_info.o)
+                              build_l4d2/smsdk_ext.o (vtable for __cxxabiv1::__vmi_class_type_info)
+/usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vterminate.o)
+                              /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o) (__gnu_cxx::__verbose_terminate_handler())
+/usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(cp-demangle.o)
+                              /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vterminate.o) (__cxa_demangle)
+/usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+                              /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o) (__cxa_allocate_exception)
+/usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_call.o)
+                              /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o) (__cxa_call_terminate)
+/usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                              /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o) (std::exception::~exception())
+/usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_term_handler.o)
+                              /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o) (__cxxabiv1::__terminate_handler)
+/usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_type.o)
+                              /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vterminate.o) (__cxa_current_exception_type)
+/usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2.o)
+                              /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o) (_Unwind_SetGR)
+/usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2-fde-dip.o)
+                              /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2.o) (_Unwind_Find_FDE)
+
+As-needed library included to satisfy reference by file (symbol)
+
+ld-linux.so.2                 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_globals.o) (___tls_get_addr@@GLIBC_2.3)
+
+Discarded input sections
+
+ .group         0x00000000        0x8 /lib/i386-linux-gnu/crti.o
+ .note.GNU-stack
+                0x00000000        0x0 /lib/i386-linux-gnu/crti.o
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/crtbeginS.o
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/crtbeginS.o
+ .text.__x86.get_pc_thunk.bx
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/crtbeginS.o
+ .note.GNU-stack
+                0x00000000        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/crtbeginS.o
+ .group         0x00000000        0x8 build_l4d2/smsdk_ext.o
+ .group         0x00000000        0x8 build_l4d2/smsdk_ext.o
+ .group         0x00000000        0xc build_l4d2/smsdk_ext.o
+ .group         0x00000000        0x8 build_l4d2/smsdk_ext.o
+ .group         0x00000000        0x8 build_l4d2/smsdk_ext.o
+ .group         0x00000000        0x8 build_l4d2/smsdk_ext.o
+ .group         0x00000000        0x8 build_l4d2/smsdk_ext.o
+ .group         0x00000000        0x8 build_l4d2/smsdk_ext.o
+ .group         0x00000000        0x8 build_l4d2/smsdk_ext.o
+ .group         0x00000000        0x8 build_l4d2/smsdk_ext.o
+ .group         0x00000000        0x8 build_l4d2/smsdk_ext.o
+ .group         0x00000000        0x8 build_l4d2/smsdk_ext.o
+ .group         0x00000000        0xc build_l4d2/smsdk_ext.o
+ .group         0x00000000        0x8 build_l4d2/smsdk_ext.o
+ .group         0x00000000        0xc build_l4d2/smsdk_ext.o
+ .note.GNU-stack
+                0x00000000        0x0 build_l4d2/smsdk_ext.o
+ .llvm_addrsig  0x00000000        0xc build_l4d2/smsdk_ext.o
+ .group         0x00000000        0xc build_l4d2/detours.o
+ .group         0x00000000        0xc build_l4d2/detours.o
+ .note.GNU-stack
+                0x00000000        0x0 build_l4d2/detours.o
+ .llvm_addrsig  0x00000000        0x1 build_l4d2/detours.o
+ .group         0x00000000        0x8 build_l4d2/defibfix.o
+ .text._ZN8SourceMM10ISmmPluginD2Ev
+                0x00000000        0xa build_l4d2/defibfix.o
+ .group         0x00000000        0x8 build_l4d2/defibfix.o
+ .group         0x00000000        0xc build_l4d2/defibfix.o
+ .group         0x00000000        0x8 build_l4d2/defibfix.o
+ .group         0x00000000        0x8 build_l4d2/defibfix.o
+ .group         0x00000000        0x8 build_l4d2/defibfix.o
+ .group         0x00000000        0x8 build_l4d2/defibfix.o
+ .group         0x00000000        0x8 build_l4d2/defibfix.o
+ .group         0x00000000        0x8 build_l4d2/defibfix.o
+ .group         0x00000000        0x8 build_l4d2/defibfix.o
+ .group         0x00000000        0x8 build_l4d2/defibfix.o
+ .text._ZN8SourceMM10ISmmPlugin13GetApiVersionEv
+                0x00000000        0xf build_l4d2/defibfix.o
+ .text._ZN8SourceMM10ISmmPlugin16AllPluginsLoadedEv
+                0x00000000        0xa build_l4d2/defibfix.o
+ .text._ZN8SourceMM10ISmmPlugin12QueryRunningEPcj
+                0x00000000        0xc build_l4d2/defibfix.o
+ .text._ZN9SourceMod19IExtensionInterface19GetExtensionVersionEv
+                0x00000000        0xf build_l4d2/defibfix.o
+ .text._ZN9SourceMod19IExtensionInterface18QueryInterfaceDropEPNS_11SMInterfaceE
+                0x00000000        0xc build_l4d2/defibfix.o
+ .text._ZN9SourceMod19IExtensionInterface19NotifyInterfaceDropEPNS_11SMInterfaceE
+                0x00000000        0xa build_l4d2/defibfix.o
+ .text._ZN9SourceMod19IExtensionInterface12QueryRunningEPcj
+                0x00000000        0xc build_l4d2/defibfix.o
+ .text._ZN9SourceMod19IExtensionInterface14OnCoreMapStartEP7edict_tii
+                0x00000000        0xa build_l4d2/defibfix.o
+ .text._ZN9SourceMod19IExtensionInterface12OnCoreMapEndEv
+                0x00000000        0xa build_l4d2/defibfix.o
+ .note.GNU-stack
+                0x00000000        0x0 build_l4d2/defibfix.o
+ .llvm_addrsig  0x00000000       0x16 build_l4d2/defibfix.o
+ .note.GNU-stack
+                0x00000000        0x0 build_l4d2/asm.o
+ .llvm_addrsig  0x00000000        0x0 build_l4d2/asm.o
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(class_type_info.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(class_type_info.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(class_type_info.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(class_type_info.o)
+ .text.__x86.get_pc_thunk.bx
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(class_type_info.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(class_type_info.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(del_ops.o)
+ .text.__x86.get_pc_thunk.bx
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(del_ops.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(del_ops.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_catch.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_catch.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_catch.o)
+ .text.__x86.get_pc_thunk.bx
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_catch.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_catch.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_globals.o)
+ .text.__x86.get_pc_thunk.bx
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_globals.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_globals.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+ .text.__x86.get_pc_thunk.bx
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+ .text.__x86.get_pc_thunk.si
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+ .data.rel.local.DW.ref.__gxx_personality_v0
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o)
+ .text.__x86.get_pc_thunk.ax
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o)
+ .text.__x86.get_pc_thunk.dx
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o)
+ .text.__x86.get_pc_thunk.bx
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o)
+ .text.__x86.get_pc_thunk.si
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o)
+ .data.rel.local.DW.ref.__gxx_personality_v0
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_throw.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_throw.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_throw.o)
+ .stapsdt.base  0x00000000        0x1 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_throw.o)
+ .text.__x86.get_pc_thunk.bx
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_throw.o)
+ .text.__x86.get_pc_thunk.si
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_throw.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_throw.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_unex_handler.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(si_class_type_info.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(si_class_type_info.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(si_class_type_info.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(si_class_type_info.o)
+ .text.__x86.get_pc_thunk.bx
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(si_class_type_info.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(si_class_type_info.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(tinfo.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(tinfo.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(tinfo.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(tinfo.o)
+ .text.__x86.get_pc_thunk.bx
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(tinfo.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(tinfo.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vmi_class_type_info.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vmi_class_type_info.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vmi_class_type_info.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vmi_class_type_info.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vmi_class_type_info.o)
+ .text.__x86.get_pc_thunk.ax
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vmi_class_type_info.o)
+ .text.__x86.get_pc_thunk.bx
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vmi_class_type_info.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vmi_class_type_info.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vterminate.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vterminate.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vterminate.o)
+ .text.__x86.get_pc_thunk.si
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vterminate.o)
+ .data.rel.local.DW.ref.__gxx_personality_v0
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vterminate.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vterminate.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(cp-demangle.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(cp-demangle.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(cp-demangle.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(cp-demangle.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(cp-demangle.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(cp-demangle.o)
+ .text.__x86.get_pc_thunk.dx
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(cp-demangle.o)
+ .text.__x86.get_pc_thunk.cx
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(cp-demangle.o)
+ .text.__x86.get_pc_thunk.bx
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(cp-demangle.o)
+ .text.__x86.get_pc_thunk.si
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(cp-demangle.o)
+ .text.__x86.get_pc_thunk.bp
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(cp-demangle.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(cp-demangle.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .group         0x00000000       0x14 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .group         0x00000000       0x14 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .text.__x86.get_pc_thunk.ax
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .text.__x86.get_pc_thunk.bx
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .data.rel.local.DW.ref.__gxx_personality_v0
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_call.o)
+ .text.__x86.get_pc_thunk.bx
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_call.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_call.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+ .group         0x00000000        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+ .text.__x86.get_pc_thunk.ax
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+ .text.__x86.get_pc_thunk.bx
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_term_handler.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_type.o)
+ .text.__x86.get_pc_thunk.bx
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_type.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_type.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2.o)
+ .text.__x86.get_pc_thunk.ax
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2.o)
+ .text.__x86.get_pc_thunk.cx
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2.o)
+ .text.__x86.get_pc_thunk.bx
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2.o)
+ .text.__x86.get_pc_thunk.si
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2.o)
+ .text.__x86.get_pc_thunk.di
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2-fde-dip.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2-fde-dip.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2-fde-dip.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2-fde-dip.o)
+ .group         0x00000000        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2-fde-dip.o)
+ .text.__x86.get_pc_thunk.cx
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2-fde-dip.o)
+ .text.__x86.get_pc_thunk.bx
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2-fde-dip.o)
+ .text.__x86.get_pc_thunk.si
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2-fde-dip.o)
+ .text.__x86.get_pc_thunk.di
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2-fde-dip.o)
+ .text.__x86.get_pc_thunk.bp
+                0x00000000        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2-fde-dip.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2-fde-dip.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/crtendS.o
+ .note.GNU-stack
+                0x00000000        0x0 /lib/i386-linux-gnu/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /lib/i386-linux-gnu/crti.o
+LOAD /usr/bin/../lib/gcc/i686-linux-gnu/12/crtbeginS.o
+LOAD build_l4d2/smsdk_ext.o
+LOAD build_l4d2/detours.o
+LOAD build_l4d2/defibfix.o
+LOAD build_l4d2/asm.o
+LOAD ../hl2sdk-l4d2/lib/linux/tier1_i486.a
+LOAD ../hl2sdk-l4d2/lib/linux/mathlib_i486.a
+LOAD libvstdlib_srv.so
+LOAD libtier0_srv.so
+LOAD /lib/i386-linux-gnu/libdl.a
+LOAD /lib/i386-linux-gnu/libm.so
+LOAD /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a
+LOAD /lib/i386-linux-gnu/libm.so
+LOAD /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc.a
+LOAD /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a
+LOAD /lib/i386-linux-gnu/libc.so
+START GROUP
+LOAD /lib/i386-linux-gnu/libc.so.6
+LOAD /usr/lib/i386-linux-gnu/libc_nonshared.a
+LOAD /lib/ld-linux.so.2
+END GROUP
+LOAD /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc.a
+LOAD /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a
+LOAD /usr/bin/../lib/gcc/i686-linux-gnu/12/crtendS.o
+LOAD /lib/i386-linux-gnu/crtn.o
+                0x00000174                        . = (SEGMENT_START ("text-segment", 0x0) + SIZEOF_HEADERS)
+
+.note.gnu.build-id
+                0x00000174       0x24
+ *(.note.gnu.build-id)
+ .note.gnu.build-id
+                0x00000174       0x24 /lib/i386-linux-gnu/crti.o
+
+.hash           0x00000198      0x140
+ *(.hash)
+ .hash          0x00000198      0x140 /lib/i386-linux-gnu/crti.o
+
+.gnu.hash       0x000002d8       0x48
+ *(.gnu.hash)
+ .gnu.hash      0x000002d8       0x48 /lib/i386-linux-gnu/crti.o
+
+.dynsym         0x00000320      0x290
+ *(.dynsym)
+ .dynsym        0x00000320      0x290 /lib/i386-linux-gnu/crti.o
+
+.dynstr         0x000005b0      0x228
+ *(.dynstr)
+ .dynstr        0x000005b0      0x228 /lib/i386-linux-gnu/crti.o
+
+.gnu.version    0x000007d8       0x52
+ *(.gnu.version)
+ .gnu.version   0x000007d8       0x52 /lib/i386-linux-gnu/crti.o
+
+.gnu.version_d  0x0000082c        0x0
+ *(.gnu.version_d)
+ .gnu.version_d
+                0x0000082c        0x0 /lib/i386-linux-gnu/crti.o
+
+.gnu.version_r  0x0000082c       0x70
+ *(.gnu.version_r)
+ .gnu.version_r
+                0x0000082c       0x70 /lib/i386-linux-gnu/crti.o
+
+.rel.dyn        0x0000089c      0xe50
+ *(.rel.init)
+ .rel.init      0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ *(.rel.text .rel.text.* .rel.gnu.linkonce.t.*)
+ .rel.text      0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZN10__cxxabiv117__class_type_infoD2Ev
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZN10__cxxabiv117__class_type_infoD0Ev
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZNK10__cxxabiv117__class_type_info11__do_upcastEPKS0_PKvRNS0_15__upcast_resultE
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZNK10__cxxabiv117__class_type_info10__do_catchEPKSt9type_infoPPvj
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZNK10__cxxabiv117__class_type_info12__do_dyncastEiNS0_10__sub_kindEPKS0_PKvS3_S5_RNS0_16__dyncast_resultE
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZdlPvj
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text.__cxa_begin_catch
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text.__cxa_end_catch
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZSt18uncaught_exceptionv
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZSt19uncaught_exceptionsv
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text.__cxa_get_globals_fast
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text.__cxa_get_globals
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZL28read_encoded_value_with_basehjPKhPj
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZL15get_ttype_entryP16lsda_header_infom
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZL21base_of_encoded_valuehP15_Unwind_Context
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZL17parse_lsda_headerP15_Unwind_ContextPKhP16lsda_header_info
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text.__gxx_personality_v0
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text.__cxa_call_unexpected
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZN10__cxxabiv111__terminateEPFvvE
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZSt13set_terminatePFvvE
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZSt13get_terminatev
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZSt9terminatev
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZN10__cxxabiv112__unexpectedEPFvvE
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZSt14set_unexpectedPFvvE
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZSt14get_unexpectedv
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZSt10unexpectedv
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZL23__gxx_exception_cleanup19_Unwind_Reason_CodeP17_Unwind_Exception
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text.__cxa_init_primary_exception
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text.__cxa_throw
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text.__cxa_rethrow
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZN10__cxxabiv120__si_class_type_infoD2Ev
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZN10__cxxabiv120__si_class_type_infoD0Ev
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZNK10__cxxabiv120__si_class_type_info12__do_dyncastEiNS_17__class_type_info10__sub_kindEPKS1_PKvS4_S6_RNS1_16__dyncast_resultE
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZNK10__cxxabiv120__si_class_type_info20__do_find_public_srcEiPKvPKNS_17__class_type_infoES2_
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZNK10__cxxabiv120__si_class_type_info11__do_upcastEPKNS_17__class_type_infoEPKvRNS1_15__upcast_resultE
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZNSt9type_infoD0Ev
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZNKSt9type_info10__do_catchEPKS_PPvj
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZN10__cxxabiv121__vmi_class_type_infoD2Ev
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZN10__cxxabiv121__vmi_class_type_infoD0Ev
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZNK10__cxxabiv121__vmi_class_type_info20__do_find_public_srcEiPKvPKNS_17__class_type_infoES2_
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZNK10__cxxabiv121__vmi_class_type_info12__do_dyncastEiNS_17__class_type_info10__sub_kindEPKS1_PKvS4_S6_RNS1_16__dyncast_resultE
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZNK10__cxxabiv121__vmi_class_type_info11__do_upcastEPKNS_17__class_type_infoEPKvRNS1_15__upcast_resultE
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZN9__gnu_cxx27__verbose_terminate_handlerEv
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZNK9__gnu_cxx24__concurrence_lock_error4whatEv
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZNK9__gnu_cxx26__concurrence_unlock_error4whatEv
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZN9__gnu_cxx24__concurrence_lock_errorD2Ev
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZN9__gnu_cxx26__concurrence_unlock_errorD2Ev
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZN9__gnu_cxx24__concurrence_lock_errorD0Ev
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZN9__gnu_cxx26__concurrence_unlock_errorD0Ev
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text.unlikely._ZN9__gnu_cxx30__throw_concurrence_lock_errorEv
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text.unlikely._ZN9__gnu_cxx32__throw_concurrence_unlock_errorEv
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZN12_GLOBAL__N_14pool4freeEPv.constprop.0
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZN12_GLOBAL__N_14pool8allocateEj.constprop.0
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZN9__gnu_cxx9__freeresEv
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text.__cxa_allocate_exception
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text.__cxa_free_exception
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text.__cxa_allocate_dependent_exception
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text.__cxa_free_dependent_exception
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text.startup._GLOBAL__sub_I_eh_alloc.cc
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text.__cxa_call_terminate
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZNSt13bad_exceptionD2Ev
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZNKSt9exception4whatEv
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZNKSt13bad_exception4whatEv
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZNSt9exceptionD0Ev
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZNSt13bad_exceptionD0Ev
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZN10__cxxabiv115__forced_unwindD0Ev
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZN10__cxxabiv119__foreign_exceptionD0Ev
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZGTtNKSt9exception4whatEv
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text._ZGTtNKSt13bad_exception4whatEv
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.text.__cxa_current_exception_type
+                0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ *(.rel.fini)
+ .rel.fini      0x0000089c        0x0 /lib/i386-linux-gnu/crti.o
+ *(.rel.rodata .rel.rodata.* .rel.gnu.linkonce.r.*)
+ *(.rel.data.rel.ro .rel.data.rel.ro.* .rel.gnu.linkonce.d.rel.ro.*)
+ .rel.data.rel.ro
+                0x0000089c      0x3f8 /lib/i386-linux-gnu/crti.o
+ .rel.data.rel.ro._ZTIN8SourceMM10ISmmPluginE
+                0x00000c94       0x10 /lib/i386-linux-gnu/crti.o
+ .rel.data.rel.ro._ZTIN9SourceMod19IExtensionInterfaceE
+                0x00000ca4       0x10 /lib/i386-linux-gnu/crti.o
+ .rel.data.rel.ro._ZTIN10__cxxabiv117__class_type_infoE
+                0x00000cb4       0x18 /lib/i386-linux-gnu/crti.o
+ .rel.data.rel.ro._ZTVN10__cxxabiv117__class_type_infoE
+                0x00000ccc       0x50 /lib/i386-linux-gnu/crti.o
+ .rel.data.rel.ro._ZTIN10__cxxabiv120__si_class_type_infoE
+                0x00000d1c       0x18 /lib/i386-linux-gnu/crti.o
+ .rel.data.rel.ro._ZTVN10__cxxabiv120__si_class_type_infoE
+                0x00000d34       0x50 /lib/i386-linux-gnu/crti.o
+ .rel.data.rel.ro._ZTISt9type_info
+                0x00000d84       0x10 /lib/i386-linux-gnu/crti.o
+ .rel.data.rel.ro._ZTVSt9type_info
+                0x00000d94       0x38 /lib/i386-linux-gnu/crti.o
+ .rel.data.rel.ro._ZTIN10__cxxabiv121__vmi_class_type_infoE
+                0x00000dcc       0x18 /lib/i386-linux-gnu/crti.o
+ .rel.data.rel.ro._ZTVN10__cxxabiv121__vmi_class_type_infoE
+                0x00000de4       0x50 /lib/i386-linux-gnu/crti.o
+ .rel.data.rel.ro.local
+                0x00000e34      0x6f0 /lib/i386-linux-gnu/crti.o
+ .rel.data.rel.ro._ZTIN9__gnu_cxx24__concurrence_lock_errorE
+                0x00001524       0x18 /lib/i386-linux-gnu/crti.o
+ .rel.data.rel.ro._ZTIN9__gnu_cxx26__concurrence_unlock_errorE
+                0x0000153c       0x18 /lib/i386-linux-gnu/crti.o
+ .rel.data.rel.ro._ZTVN9__gnu_cxx24__concurrence_lock_errorE
+                0x00001554       0x20 /lib/i386-linux-gnu/crti.o
+ .rel.data.rel.ro._ZTVN9__gnu_cxx26__concurrence_unlock_errorE
+                0x00001574       0x20 /lib/i386-linux-gnu/crti.o
+ .rel.data.rel.ro._ZTISt9exception
+                0x00001594       0x10 /lib/i386-linux-gnu/crti.o
+ .rel.data.rel.ro._ZTISt13bad_exception
+                0x000015a4       0x18 /lib/i386-linux-gnu/crti.o
+ .rel.data.rel.ro._ZTIN10__cxxabiv115__forced_unwindE
+                0x000015bc       0x10 /lib/i386-linux-gnu/crti.o
+ .rel.data.rel.ro._ZTIN10__cxxabiv119__foreign_exceptionE
+                0x000015cc       0x10 /lib/i386-linux-gnu/crti.o
+ .rel.data.rel.ro._ZTVSt9exception
+                0x000015dc       0x20 /lib/i386-linux-gnu/crti.o
+ .rel.data.rel.ro._ZTVSt13bad_exception
+                0x000015fc       0x20 /lib/i386-linux-gnu/crti.o
+ .rel.data.rel.ro._ZTVN10__cxxabiv115__forced_unwindE
+                0x0000161c       0x10 /lib/i386-linux-gnu/crti.o
+ .rel.data.rel.ro._ZTVN10__cxxabiv119__foreign_exceptionE
+                0x0000162c       0x10 /lib/i386-linux-gnu/crti.o
+ *(.rel.data .rel.data.* .rel.gnu.linkonce.d.*)
+ .rel.data.rel.local
+                0x0000163c        0x8 /lib/i386-linux-gnu/crti.o
+ .rel.data.DW.ref.__gxx_personality_v0
+                0x00001644        0x8 /lib/i386-linux-gnu/crti.o
+ .rel.data      0x0000164c        0x8 /lib/i386-linux-gnu/crti.o
+ .rel.data.rel._ZN10__cxxabiv120__unexpected_handlerE
+                0x00001654        0x8 /lib/i386-linux-gnu/crti.o
+ .rel.data.rel.local.DW.ref._ZTISt9exception
+                0x0000165c        0x8 /lib/i386-linux-gnu/crti.o
+ .rel.data.rel._ZN10__cxxabiv119__terminate_handlerE
+                0x00001664        0x8 /lib/i386-linux-gnu/crti.o
+ *(.rel.tdata .rel.tdata.* .rel.gnu.linkonce.td.*)
+ *(.rel.tbss .rel.tbss.* .rel.gnu.linkonce.tb.*)
+ *(.rel.ctors)
+ *(.rel.dtors)
+ *(.rel.got)
+ .rel.got       0x0000166c       0x60 /lib/i386-linux-gnu/crti.o
+ *(.rel.bss .rel.bss.* .rel.gnu.linkonce.b.*)
+ *(.rel.ifunc)
+ .rel.ifunc     0x000016cc        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.fini_array
+                0x000016cc        0x8 /lib/i386-linux-gnu/crti.o
+ .rel.init_array
+                0x000016d4       0x18 /lib/i386-linux-gnu/crti.o
+ .rel.eh_frame  0x000016ec        0x0 /lib/i386-linux-gnu/crti.o
+ .rel.gcc_except_table._ZN9__gnu_cxx27__verbose_terminate_handlerEv
+                0x000016ec        0x0 /lib/i386-linux-gnu/crti.o
+
+.rel.plt        0x000016ec       0xd8
+ *(.rel.plt)
+ .rel.plt       0x000016ec       0xd8 /lib/i386-linux-gnu/crti.o
+ *(.rel.iplt)
+
+.relr.dyn
+ *(.relr.dyn)
+                0x00002000                        . = ALIGN (CONSTANT (MAXPAGESIZE))
+
+.init           0x00002000       0x20
+ *(SORT_NONE(.init))
+ .init          0x00002000       0x1b /lib/i386-linux-gnu/crti.o
+                0x00002000                _init
+ .init          0x0000201b        0x5 /lib/i386-linux-gnu/crtn.o
+
+.plt            0x00002020      0x1c0
+ *(.plt)
+ .plt           0x00002020      0x1c0 /lib/i386-linux-gnu/crti.o
+ *(.iplt)
+
+.plt.got        0x000021e0        0x8
+ *(.plt.got)
+ .plt.got       0x000021e0        0x8 /lib/i386-linux-gnu/crti.o
+
+.plt.sec
+ *(.plt.sec)
+
+.text           0x000021f0    0x13e2d
+ *(.text.unlikely .text.*_unlikely .text.unlikely.*)
+ .text.unlikely._ZL28read_encoded_value_with_basehjPKhPj
+                0x000021f0        0x7 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+ .text.unlikely._ZL15get_ttype_entryP16lsda_header_infom
+                0x000021f7        0x7 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+ .text.unlikely._ZL21base_of_encoded_valuehP15_Unwind_Context
+                0x000021fe        0x5 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+ .text.unlikely.__gxx_personality_v0
+                0x00002203       0x12 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+ .text.unlikely.__cxa_call_unexpected
+                0x00002215       0xbb /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+ .text.unlikely._ZN10__cxxabiv111__terminateEPFvvE
+                0x000022d0       0x17 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o)
+ .text.unlikely._ZN9__gnu_cxx27__verbose_terminate_handlerEv
+                0x000022e7       0x93 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vterminate.o)
+ .text.unlikely
+                0x0000237a       0x48 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(cp-demangle.o)
+ .text.unlikely._ZN9__gnu_cxx30__throw_concurrence_lock_errorEv
+                0x000023c2       0x36 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+                0x000023c2                __gnu_cxx::__throw_concurrence_lock_error()
+ .text.unlikely._ZN9__gnu_cxx32__throw_concurrence_unlock_errorEv
+                0x000023f8       0x36 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+                0x000023f8                __gnu_cxx::__throw_concurrence_unlock_error()
+ .text.unlikely._ZN12_GLOBAL__N_14pool4freeEPv.constprop.0
+                0x0000242e        0xa /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .text.unlikely._ZN12_GLOBAL__N_14pool8allocateEj.constprop.0
+                0x00002438        0xa /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .text.unlikely
+                0x00002442       0x84 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2.o)
+ .text.unlikely
+                0x000024c6       0x3e /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2-fde-dip.o)
+ *(.text.exit .text.exit.*)
+ *(.text.startup .text.startup.*)
+ *fill*         0x00002504        0xc 
+ .text.startup  0x00002510       0x74 build_l4d2/defibfix.o
+ *fill*         0x00002584        0xc 
+ .text.startup._GLOBAL__sub_I_eh_alloc.cc
+                0x00002590       0x68 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ *(.text.hot .text.hot.*)
+ *(SORT_BY_NAME(.text.sorted.*))
+ *(.text .stub .text.* .gnu.linkonce.t.*)
+ .text          0x000025f8        0x0 /lib/i386-linux-gnu/crti.o
+ *fill*         0x000025f8        0x8 
+ .text.__x86.get_pc_thunk.bx
+                0x00002600        0x4 /lib/i386-linux-gnu/crti.o
+                0x00002600                __x86.get_pc_thunk.bx
+ *fill*         0x00002604        0xc 
+ .text          0x00002610       0xe5 /usr/bin/../lib/gcc/i686-linux-gnu/12/crtbeginS.o
+ .text.__x86.get_pc_thunk.dx
+                0x000026f5        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/crtbeginS.o
+                0x000026f5                __x86.get_pc_thunk.dx
+ *fill*         0x000026f9        0x7 
+ .text          0x00002700     0x1537 build_l4d2/smsdk_ext.o
+                0x00002700                GetSMExtAPI
+                0x00002730                SDKExtension::SDKExtension()
+                0x00002730                SDKExtension::SDKExtension()
+                0x00002770                SDKExtension::OnExtensionLoad(SourceMod::IExtension*, SourceMod::IShareSys*, char*, unsigned int, bool)
+                0x00002ae0                non-virtual thunk to SDKExtension::OnExtensionLoad(SourceMod::IExtension*, SourceMod::IShareSys*, char*, unsigned int, bool)
+                0x00002b20                SDKExtension::IsMetamodExtension()
+                0x00002b30                non-virtual thunk to SDKExtension::IsMetamodExtension()
+                0x00002b40                SDKExtension::OnExtensionPauseChange(bool)
+                0x00002b80                non-virtual thunk to SDKExtension::OnExtensionPauseChange(bool)
+                0x00002bc0                SDKExtension::OnExtensionsAllLoaded()
+                0x00002bf0                non-virtual thunk to SDKExtension::OnExtensionsAllLoaded()
+                0x00002c20                SDKExtension::OnExtensionUnload()
+                0x00002c50                non-virtual thunk to SDKExtension::OnExtensionUnload()
+                0x00002c80                SDKExtension::OnDependenciesDropped()
+                0x00002cb0                non-virtual thunk to SDKExtension::OnDependenciesDropped()
+                0x00002ce0                SDKExtension::GetExtensionAuthor()
+                0x00002d00                non-virtual thunk to SDKExtension::GetExtensionAuthor()
+                0x00002d20                SDKExtension::GetExtensionDateString()
+                0x00002d40                non-virtual thunk to SDKExtension::GetExtensionDateString()
+                0x00002d60                SDKExtension::GetExtensionDescription()
+                0x00002d80                non-virtual thunk to SDKExtension::GetExtensionDescription()
+                0x00002da0                SDKExtension::GetExtensionVerString()
+                0x00002dc0                non-virtual thunk to SDKExtension::GetExtensionVerString()
+                0x00002de0                SDKExtension::GetExtensionName()
+                0x00002e00                non-virtual thunk to SDKExtension::GetExtensionName()
+                0x00002e20                SDKExtension::GetExtensionTag()
+                0x00002e40                non-virtual thunk to SDKExtension::GetExtensionTag()
+                0x00002e60                SDKExtension::GetExtensionURL()
+                0x00002e80                non-virtual thunk to SDKExtension::GetExtensionURL()
+                0x00002ea0                SDKExtension::SDK_OnLoad(char*, unsigned int, bool)
+                0x00002eb0                SDKExtension::SDK_OnUnload()
+                0x00002ec0                SDKExtension::SDK_OnPauseChange(bool)
+                0x00002ed0                SDKExtension::SDK_OnAllLoaded()
+                0x00002ee0                SDKExtension::SDK_OnDependenciesDropped()
+                0x00002ef0                CreateInterface_MMS
+                0x00002f30                SDKExtension::Load(int, SourceMM::ISmmAPI*, char*, unsigned int, bool)
+                0x00003030                SDKExtension::Unload(char*, unsigned int)
+                0x00003360                SDKExtension::Pause(char*, unsigned int)
+                0x00003680                SDKExtension::Unpause(char*, unsigned int)
+                0x000039c0                SDKExtension::GetAuthor()
+                0x000039f0                SDKExtension::GetDate()
+                0x00003a20                SDKExtension::GetDescription()
+                0x00003a50                SDKExtension::GetLicense()
+                0x00003a70                SDKExtension::GetLogTag()
+                0x00003aa0                SDKExtension::GetName()
+                0x00003ad0                SDKExtension::GetURL()
+                0x00003b00                SDKExtension::GetVersion()
+                0x00003b30                SDKExtension::SDK_OnMetamodCreateInterface(MetamodVersionInfo const*, MetamodLoaderInfo const*)
+                0x00003b40                SDKExtension::SDK_OnMetamodLoad(SourceMM::ISmmAPI*, char*, unsigned int, bool)
+                0x00003b50                SDKExtension::SDK_OnMetamodUnload(char*, unsigned int)
+                0x00003b60                SDKExtension::SDK_OnMetamodPauseChange(bool, char*, unsigned int)
+                0x00003b70                __cxa_pure_virtual
+                0x00003b80                operator new(unsigned int)
+                0x00003bb0                operator new[](unsigned int)
+                0x00003be0                operator delete(void*)
+                0x00003c10                operator delete[](void*)
+ *fill*         0x00003c37        0x9 
+ .text._ZN8SourceMM10ISmmPlugin13GetApiVersionEv
+                0x00003c40        0xf build_l4d2/smsdk_ext.o
+                0x00003c40                SourceMM::ISmmPlugin::GetApiVersion()
+ *fill*         0x00003c4f        0x1 
+ .text._ZN8SourceMM10ISmmPluginD2Ev
+                0x00003c50        0xa build_l4d2/smsdk_ext.o
+                0x00003c50                SourceMM::ISmmPlugin::~ISmmPlugin()
+ *fill*         0x00003c5a        0x6 
+ .text._ZN12SDKExtensionD0Ev
+                0x00003c60       0x27 build_l4d2/smsdk_ext.o
+                0x00003c60                SDKExtension::~SDKExtension()
+ *fill*         0x00003c87        0x9 
+ .text._ZN8SourceMM10ISmmPlugin16AllPluginsLoadedEv
+                0x00003c90        0xa build_l4d2/smsdk_ext.o
+                0x00003c90                SourceMM::ISmmPlugin::AllPluginsLoaded()
+ *fill*         0x00003c9a        0x6 
+ .text._ZN8SourceMM10ISmmPlugin12QueryRunningEPcj
+                0x00003ca0        0xc build_l4d2/smsdk_ext.o
+                0x00003ca0                SourceMM::ISmmPlugin::QueryRunning(char*, unsigned int)
+ *fill*         0x00003cac        0x4 
+ .text._ZN9SourceMod19IExtensionInterface19GetExtensionVersionEv
+                0x00003cb0        0xf build_l4d2/smsdk_ext.o
+                0x00003cb0                SourceMod::IExtensionInterface::GetExtensionVersion()
+ *fill*         0x00003cbf        0x1 
+ .text._ZN9SourceMod19IExtensionInterface18QueryInterfaceDropEPNS_11SMInterfaceE
+                0x00003cc0        0xc build_l4d2/smsdk_ext.o
+                0x00003cc0                SourceMod::IExtensionInterface::QueryInterfaceDrop(SourceMod::SMInterface*)
+ *fill*         0x00003ccc        0x4 
+ .text._ZN9SourceMod19IExtensionInterface19NotifyInterfaceDropEPNS_11SMInterfaceE
+                0x00003cd0        0xa build_l4d2/smsdk_ext.o
+                0x00003cd0                SourceMod::IExtensionInterface::NotifyInterfaceDrop(SourceMod::SMInterface*)
+ *fill*         0x00003cda        0x6 
+ .text._ZN9SourceMod19IExtensionInterface12QueryRunningEPcj
+                0x00003ce0        0xc build_l4d2/smsdk_ext.o
+                0x00003ce0                SourceMod::IExtensionInterface::QueryRunning(char*, unsigned int)
+ *fill*         0x00003cec        0x4 
+ .text._ZN9SourceMod19IExtensionInterface14OnCoreMapStartEP7edict_tii
+                0x00003cf0        0xa build_l4d2/smsdk_ext.o
+                0x00003cf0                SourceMod::IExtensionInterface::OnCoreMapStart(edict_t*, int, int)
+ *fill*         0x00003cfa        0x6 
+ .text._ZN9SourceMod19IExtensionInterface12OnCoreMapEndEv
+                0x00003d00        0xa build_l4d2/smsdk_ext.o
+                0x00003d00                SourceMod::IExtensionInterface::OnCoreMapEnd()
+ *fill*         0x00003d0a        0x6 
+ .text          0x00003d10      0x82d build_l4d2/detours.o
+                0x00003d10                CDetourManager::Init(SourcePawn::ISourcePawnEngine*, SourceMod::IGameConfig*)
+                0x00003d40                CDetourManager::CreateDetour(void*, void**, char const*)
+                0x00003e40                CDetour::Init(SourcePawn::ISourcePawnEngine*, SourceMod::IGameConfig*)
+                0x00003eb0                CDetourManager::CreateDetour(void*, void**, void*)
+                0x00003fb0                CDetour::CDetour(void*, void**, char const*)
+                0x00003fb0                CDetour::CDetour(void*, void**, char const*)
+                0x00004000                CDetour::CDetour(void*, void**, void*)
+                0x00004000                CDetour::CDetour(void*, void**, void*)
+                0x00004050                CDetour::CreateDetour()
+                0x000042f0                CDetour::Destroy()
+                0x00004350                CDetour::IsEnabled()
+                0x00004360                CDetour::DeleteDetour()
+                0x000043b0                CDetour::DisableDetour()
+                0x00004490                CDetour::EnableDetour()
+ *fill*         0x0000453d        0x3 
+ .text.__clang_call_terminate
+                0x00004540       0x21 build_l4d2/detours.o
+                0x00004540                __clang_call_terminate
+ *fill*         0x00004561        0xf 
+ .text          0x00004570      0xc99 build_l4d2/defibfix.o
+                0x00004570                DefibFix::GetCandidate()
+                0x00004820                HxPlayerSpawn(int)
+                0x00004910                HxDefibStartClass::HxDefibStart(int, void*, void*, float)
+                0x00004b00                HxDefibEndClass::HxDefibEnd(void*, void*)
+                0x00004be0                HxDeathModel(void*)
+                0x00004d60                DefibFix::RemoveHooks()
+                0x00004e90                DefibFix::SetupHooks()
+                0x00005010                DefibFix::SDK_OnMetamodLoad(SourceMM::ISmmAPI*, char*, unsigned int, bool)
+                0x000050d0                DefibFix::SDK_OnLoad(char*, unsigned int, bool)
+                0x000051c0                DefibFix::SDK_OnUnload()
+ *fill*         0x00005209        0x7 
+ .text._ZN8DefibFixD0Ev
+                0x00005210       0x27 build_l4d2/defibfix.o
+                0x00005210                DefibFix::~DefibFix()
+ *fill*         0x00005237        0x9 
+ .text          0x00005240      0xf4e build_l4d2/asm.o
+                0x00005240                check_thunks
+                0x000052c0                copy_bytes
+                0x000060a0                inject_jmp
+                0x000060e0                inject_jmp_abs
+                0x00006100                fill_nop
+                0x00006140                eval_jump
+ .text          0x0000618e        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(class_type_info.o)
+ *fill*         0x0000618e        0x2 
+ .text._ZNK10__cxxabiv117__class_type_info11__do_upcastEPKS0_PPv
+                0x00006190       0x5c /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(class_type_info.o)
+                0x00006190                __cxxabiv1::__class_type_info::__do_upcast(__cxxabiv1::__class_type_info const*, void**) const
+ *fill*         0x000061ec        0x4 
+ .text._ZNK10__cxxabiv117__class_type_info20__do_find_public_srcEiPKvPKS0_S2_
+                0x000061f0       0x13 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(class_type_info.o)
+                0x000061f0                __cxxabiv1::__class_type_info::__do_find_public_src(int, void const*, __cxxabiv1::__class_type_info const*, void const*) const
+ *fill*         0x00006203        0xd 
+ .text._ZN10__cxxabiv117__class_type_infoD2Ev
+                0x00006210       0x29 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(class_type_info.o)
+                0x00006210                __cxxabiv1::__class_type_info::~__class_type_info()
+                0x00006210                __cxxabiv1::__class_type_info::~__class_type_info()
+ *fill*         0x00006239        0x7 
+ .text._ZN10__cxxabiv117__class_type_infoD0Ev
+                0x00006240       0x2a /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(class_type_info.o)
+                0x00006240                __cxxabiv1::__class_type_info::~__class_type_info()
+ *fill*         0x0000626a        0x6 
+ .text._ZNK10__cxxabiv117__class_type_info11__do_upcastEPKS0_PKvRNS0_15__upcast_resultE
+                0x00006270       0x65 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(class_type_info.o)
+                0x00006270                __cxxabiv1::__class_type_info::__do_upcast(__cxxabiv1::__class_type_info const*, void const*, __cxxabiv1::__class_type_info::__upcast_result&) const
+ *fill*         0x000062d5        0xb 
+ .text._ZNK10__cxxabiv117__class_type_info10__do_catchEPKSt9type_infoPPvj
+                0x000062e0       0x92 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(class_type_info.o)
+                0x000062e0                __cxxabiv1::__class_type_info::__do_catch(std::type_info const*, void**, unsigned int) const
+ *fill*         0x00006372        0xe 
+ .text._ZNK10__cxxabiv117__class_type_info12__do_dyncastEiNS0_10__sub_kindEPKS0_PKvS3_S5_RNS0_16__dyncast_resultE
+                0x00006380       0xd1 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(class_type_info.o)
+                0x00006380                __cxxabiv1::__class_type_info::__do_dyncast(int, __cxxabiv1::__class_type_info::__sub_kind, __cxxabiv1::__class_type_info const*, void const*, __cxxabiv1::__class_type_info const*, void const*, __cxxabiv1::__class_type_info::__dyncast_result&) const
+ .text          0x00006451        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(del_ops.o)
+ *fill*         0x00006451        0xf 
+ .text._ZdlPvj  0x00006460       0x1d /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(del_ops.o)
+                0x00006460                operator delete(void*, unsigned int)
+ .text          0x0000647d        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_catch.o)
+ *fill*         0x0000647d        0x3 
+ .text.__cxa_get_exception_ptr
+                0x00006480        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_catch.o)
+                0x00006480                __cxa_get_exception_ptr
+ *fill*         0x00006488        0x8 
+ .text.__cxa_begin_catch
+                0x00006490       0x9c /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_catch.o)
+                0x00006490                __cxa_begin_catch
+ *fill*         0x0000652c        0x4 
+ .text.__cxa_end_catch
+                0x00006530       0xae /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_catch.o)
+                0x00006530                __cxa_end_catch
+ *fill*         0x000065de        0x2 
+ .text._ZSt18uncaught_exceptionv
+                0x000065e0       0x21 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_catch.o)
+                0x000065e0                std::uncaught_exception()
+ *fill*         0x00006601        0xf 
+ .text._ZSt19uncaught_exceptionsv
+                0x00006610       0x1c /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_catch.o)
+                0x00006610                std::uncaught_exceptions()
+ .text.__x86.get_pc_thunk.si
+                0x0000662c        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_catch.o)
+                0x0000662c                __x86.get_pc_thunk.si
+ .text          0x00006630        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_globals.o)
+ .text.__cxa_get_globals_fast
+                0x00006630       0x20 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_globals.o)
+                0x00006630                __cxa_get_globals_fast
+ .text.__cxa_get_globals
+                0x00006650       0x20 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_globals.o)
+                0x00006650                __cxa_get_globals
+ .text          0x00006670        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+ .text._ZL16get_adjusted_ptrPKSt9type_infoS1_PPv
+                0x00006670       0x4b /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+ *fill*         0x000066bb        0x5 
+ .text._ZL28read_encoded_value_with_basehjPKhPj
+                0x000066c0      0x14d /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+ *fill*         0x0000680d        0x3 
+ .text._ZL15get_ttype_entryP16lsda_header_infom
+                0x00006810       0x9e /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+ *fill*         0x000068ae        0x2 
+ .text._ZL20check_exception_specP16lsda_header_infoPKSt9type_infoPvl
+                0x000068b0       0x6c /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+ *fill*         0x0000691c        0x4 
+ .text._ZL21base_of_encoded_valuehP15_Unwind_Context
+                0x00006920       0x81 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+ *fill*         0x000069a1        0xf 
+ .text._ZL17parse_lsda_headerP15_Unwind_ContextPKhP16lsda_header_info
+                0x000069b0       0xd3 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+ *fill*         0x00006a83        0xd 
+ .text.__gxx_personality_v0
+                0x00006a90      0x649 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+                0x00006a90                __gxx_personality_v0
+ *fill*         0x000070d9        0x7 
+ .text.__cxa_call_unexpected
+                0x000070e0       0x4d /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+                0x000070e0                __cxa_call_unexpected
+ .text.__x86.get_pc_thunk.ax
+                0x0000712d        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+                0x0000712d                __x86.get_pc_thunk.ax
+ .text.__x86.get_pc_thunk.cx
+                0x00007131        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+                0x00007131                __x86.get_pc_thunk.cx
+ .text.__x86.get_pc_thunk.bp
+                0x00007135        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+                0x00007135                __x86.get_pc_thunk.bp
+ .text          0x00007139        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o)
+ *fill*         0x00007139        0x7 
+ .text._ZN10__cxxabiv111__terminateEPFvvE
+                0x00007140       0x1e /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o)
+                0x00007140                __cxxabiv1::__terminate(void (*)())
+ *fill*         0x0000715e        0x2 
+ .text._ZSt13set_terminatePFvvE
+                0x00007160       0x28 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o)
+                0x00007160                std::set_terminate(void (*)())
+ *fill*         0x00007188        0x8 
+ .text._ZSt13get_terminatev
+                0x00007190       0x13 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o)
+                0x00007190                std::get_terminate()
+ *fill*         0x000071a3        0xd 
+ .text._ZSt9terminatev
+                0x000071b0       0x1d /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o)
+                0x000071b0                std::terminate()
+ *fill*         0x000071cd        0x3 
+ .text._ZN10__cxxabiv112__unexpectedEPFvvE
+                0x000071d0       0x18 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o)
+                0x000071d0                __cxxabiv1::__unexpected(void (*)())
+ *fill*         0x000071e8        0x8 
+ .text._ZSt14set_unexpectedPFvvE
+                0x000071f0       0x28 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o)
+                0x000071f0                std::set_unexpected(void (*)())
+ *fill*         0x00007218        0x8 
+ .text._ZSt14get_unexpectedv
+                0x00007220       0x13 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o)
+                0x00007220                std::get_unexpected()
+ *fill*         0x00007233        0xd 
+ .text._ZSt10unexpectedv
+                0x00007240       0x1d /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o)
+                0x00007240                std::unexpected()
+ .text          0x0000725d        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_throw.o)
+ *fill*         0x0000725d        0x3 
+ .text._ZL23__gxx_exception_cleanup19_Unwind_Reason_CodeP17_Unwind_Exception
+                0x00007260       0x56 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_throw.o)
+ *fill*         0x000072b6        0xa 
+ .text.__cxa_init_primary_exception
+                0x000072c0       0x59 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_throw.o)
+                0x000072c0                __cxa_init_primary_exception
+ *fill*         0x00007319        0x7 
+ .text.__cxa_throw
+                0x00007320       0x4c /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_throw.o)
+                0x00007320                __cxa_throw
+ *fill*         0x0000736c        0x4 
+ .text.__cxa_rethrow
+                0x00007370       0x90 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_throw.o)
+                0x00007370                __cxa_rethrow
+ .text          0x00007400        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_unex_handler.o)
+ .text          0x00007400        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(si_class_type_info.o)
+ .text._ZN10__cxxabiv120__si_class_type_infoD2Ev
+                0x00007400       0x29 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(si_class_type_info.o)
+                0x00007400                __cxxabiv1::__si_class_type_info::~__si_class_type_info()
+                0x00007400                __cxxabiv1::__si_class_type_info::~__si_class_type_info()
+ *fill*         0x00007429        0x7 
+ .text._ZN10__cxxabiv120__si_class_type_infoD0Ev
+                0x00007430       0x2a /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(si_class_type_info.o)
+                0x00007430                __cxxabiv1::__si_class_type_info::~__si_class_type_info()
+ *fill*         0x0000745a        0x6 
+ .text._ZNK10__cxxabiv120__si_class_type_info12__do_dyncastEiNS_17__class_type_info10__sub_kindEPKS1_PKvS4_S6_RNS1_16__dyncast_resultE
+                0x00007460      0x177 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(si_class_type_info.o)
+                0x00007460                __cxxabiv1::__si_class_type_info::__do_dyncast(int, __cxxabiv1::__class_type_info::__sub_kind, __cxxabiv1::__class_type_info const*, void const*, __cxxabiv1::__class_type_info const*, void const*, __cxxabiv1::__class_type_info::__dyncast_result&) const
+ *fill*         0x000075d7        0x9 
+ .text._ZNK10__cxxabiv120__si_class_type_info20__do_find_public_srcEiPKvPKNS_17__class_type_infoES2_
+                0x000075e0       0x9f /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(si_class_type_info.o)
+                0x000075e0                __cxxabiv1::__si_class_type_info::__do_find_public_src(int, void const*, __cxxabiv1::__class_type_info const*, void const*) const
+ *fill*         0x0000767f        0x1 
+ .text._ZNK10__cxxabiv120__si_class_type_info11__do_upcastEPKNS_17__class_type_infoEPKvRNS1_15__upcast_resultE
+                0x00007680       0x68 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(si_class_type_info.o)
+                0x00007680                __cxxabiv1::__si_class_type_info::__do_upcast(__cxxabiv1::__class_type_info const*, void const*, __cxxabiv1::__class_type_info::__upcast_result&) const
+ .text          0x000076e8        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(tinfo.o)
+ *fill*         0x000076e8        0x8 
+ .text._ZNSt9type_infoD2Ev
+                0x000076f0        0x1 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(tinfo.o)
+                0x000076f0                std::type_info::~type_info()
+                0x000076f0                std::type_info::~type_info()
+ *fill*         0x000076f1        0xf 
+ .text._ZNKSt9type_info14__is_pointer_pEv
+                0x00007700        0x3 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(tinfo.o)
+                0x00007700                std::type_info::__is_function_p() const
+                0x00007700                std::type_info::__is_pointer_p() const
+ *fill*         0x00007703        0xd 
+ .text._ZNKSt9type_info11__do_upcastEPKN10__cxxabiv117__class_type_infoEPPv
+                0x00007710        0x3 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(tinfo.o)
+                0x00007710                std::type_info::__do_upcast(__cxxabiv1::__class_type_info const*, void**) const
+ *fill*         0x00007713        0xd 
+ .text._ZNSt9type_infoD0Ev
+                0x00007720       0x2a /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(tinfo.o)
+                0x00007720                std::type_info::~type_info()
+ *fill*         0x0000774a        0x6 
+ .text._ZNKSt9type_info10__do_catchEPKS_PPvj
+                0x00007750       0x5c /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(tinfo.o)
+                0x00007750                std::type_info::__do_catch(std::type_info const*, void**, unsigned int) const
+ .text          0x000077ac        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vmi_class_type_info.o)
+ *fill*         0x000077ac        0x4 
+ .text._ZN10__cxxabiv121__vmi_class_type_infoD2Ev
+                0x000077b0       0x29 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vmi_class_type_info.o)
+                0x000077b0                __cxxabiv1::__vmi_class_type_info::~__vmi_class_type_info()
+                0x000077b0                __cxxabiv1::__vmi_class_type_info::~__vmi_class_type_info()
+ *fill*         0x000077d9        0x7 
+ .text._ZN10__cxxabiv121__vmi_class_type_infoD0Ev
+                0x000077e0       0x2a /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vmi_class_type_info.o)
+                0x000077e0                __cxxabiv1::__vmi_class_type_info::~__vmi_class_type_info()
+ *fill*         0x0000780a        0x6 
+ .text._ZNK10__cxxabiv121__vmi_class_type_info20__do_find_public_srcEiPKvPKNS_17__class_type_infoES2_
+                0x00007810       0xf5 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vmi_class_type_info.o)
+                0x00007810                __cxxabiv1::__vmi_class_type_info::__do_find_public_src(int, void const*, __cxxabiv1::__class_type_info const*, void const*) const
+ *fill*         0x00007905        0xb 
+ .text._ZNK10__cxxabiv121__vmi_class_type_info12__do_dyncastEiNS_17__class_type_info10__sub_kindEPKS1_PKvS4_S6_RNS1_16__dyncast_resultE
+                0x00007910      0x6fd /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vmi_class_type_info.o)
+                0x00007910                __cxxabiv1::__vmi_class_type_info::__do_dyncast(int, __cxxabiv1::__class_type_info::__sub_kind, __cxxabiv1::__class_type_info const*, void const*, __cxxabiv1::__class_type_info const*, void const*, __cxxabiv1::__class_type_info::__dyncast_result&) const
+ *fill*         0x0000800d        0x3 
+ .text._ZNK10__cxxabiv121__vmi_class_type_info11__do_upcastEPKNS_17__class_type_infoEPKvRNS1_15__upcast_resultE
+                0x00008010      0x236 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vmi_class_type_info.o)
+                0x00008010                __cxxabiv1::__vmi_class_type_info::__do_upcast(__cxxabiv1::__class_type_info const*, void const*, __cxxabiv1::__class_type_info::__upcast_result&) const
+ .text          0x00008246        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vterminate.o)
+ *fill*         0x00008246        0xa 
+ .text._ZN9__gnu_cxx27__verbose_terminate_handlerEv
+                0x00008250      0x117 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vterminate.o)
+                0x00008250                __gnu_cxx::__verbose_terminate_handler()
+ *fill*         0x00008367        0x9 
+ .text          0x00008370     0x8fb7 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(cp-demangle.o)
+                0x00011140                __cxa_demangle
+                0x000112f0                __gcclibcxx_demangle_callback
+ .text.__x86.get_pc_thunk.di
+                0x00011327        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(cp-demangle.o)
+                0x00011327                __x86.get_pc_thunk.di
+ .text          0x0001132b        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ *fill*         0x0001132b        0x5 
+ .text._ZNK9__gnu_cxx24__concurrence_lock_error4whatEv
+                0x00011330       0x11 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+                0x00011330                __gnu_cxx::__concurrence_lock_error::what() const
+ *fill*         0x00011341        0xf 
+ .text._ZNK9__gnu_cxx26__concurrence_unlock_error4whatEv
+                0x00011350       0x11 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+                0x00011350                __gnu_cxx::__concurrence_unlock_error::what() const
+ *fill*         0x00011361        0xf 
+ .text._ZN9__gnu_cxx24__concurrence_lock_errorD2Ev
+                0x00011370       0x29 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+                0x00011370                __gnu_cxx::__concurrence_lock_error::~__concurrence_lock_error()
+                0x00011370                __gnu_cxx::__concurrence_lock_error::~__concurrence_lock_error()
+ *fill*         0x00011399        0x7 
+ .text._ZN9__gnu_cxx26__concurrence_unlock_errorD2Ev
+                0x000113a0       0x29 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+                0x000113a0                __gnu_cxx::__concurrence_unlock_error::~__concurrence_unlock_error()
+                0x000113a0                __gnu_cxx::__concurrence_unlock_error::~__concurrence_unlock_error()
+ *fill*         0x000113c9        0x7 
+ .text._ZN9__gnu_cxx24__concurrence_lock_errorD0Ev
+                0x000113d0       0x35 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+                0x000113d0                __gnu_cxx::__concurrence_lock_error::~__concurrence_lock_error()
+ *fill*         0x00011405        0xb 
+ .text._ZN9__gnu_cxx26__concurrence_unlock_errorD0Ev
+                0x00011410       0x35 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+                0x00011410                __gnu_cxx::__concurrence_unlock_error::~__concurrence_unlock_error()
+ *fill*         0x00011445        0xb 
+ .text._ZN12_GLOBAL__N_14pool4freeEPv.constprop.0
+                0x00011450      0x137 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ *fill*         0x00011587        0x9 
+ .text._ZN12_GLOBAL__N_14pool8allocateEj.constprop.0
+                0x00011590       0xba /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ *fill*         0x0001164a        0x6 
+ .text._ZN9__gnu_cxx9__freeresEv
+                0x00011650       0x34 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+                0x00011650                __gnu_cxx::__freeres()
+ *fill*         0x00011684        0xc 
+ .text.__cxa_allocate_exception
+                0x00011690       0x62 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+                0x00011690                __cxa_allocate_exception
+ *fill*         0x000116f2        0xe 
+ .text.__cxa_free_exception
+                0x00011700       0x4a /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+                0x00011700                __cxa_free_exception
+ *fill*         0x0001174a        0x6 
+ .text.__cxa_allocate_dependent_exception
+                0x00011750       0x5e /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+                0x00011750                __cxa_allocate_dependent_exception
+ *fill*         0x000117ae        0x2 
+ .text.__cxa_free_dependent_exception
+                0x000117b0       0x4a /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+                0x000117b0                __cxa_free_dependent_exception
+ .text          0x000117fa        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_call.o)
+ *fill*         0x000117fa        0x6 
+ .text.__cxa_call_terminate
+                0x00011800       0x5b /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_call.o)
+                0x00011800                __cxa_call_terminate
+ .text          0x0001185b        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+ *fill*         0x0001185b        0x5 
+ .text._ZNSt9exceptionD2Ev
+                0x00011860        0x1 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                0x00011860                std::exception::~exception()
+                0x00011860                std::exception::~exception()
+ *fill*         0x00011861        0xf 
+ .text._ZNSt13bad_exceptionD2Ev
+                0x00011870       0x29 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                0x00011870                std::bad_exception::~bad_exception()
+                0x00011870                std::bad_exception::~bad_exception()
+ *fill*         0x00011899        0x7 
+ .text._ZNKSt9exception4whatEv
+                0x000118a0       0x11 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                0x000118a0                std::exception::what() const
+ *fill*         0x000118b1        0xf 
+ .text._ZNKSt13bad_exception4whatEv
+                0x000118c0       0x11 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                0x000118c0                std::bad_exception::what() const
+ *fill*         0x000118d1        0xf 
+ .text._ZNSt9exceptionD0Ev
+                0x000118e0       0x2a /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                0x000118e0                std::exception::~exception()
+ *fill*         0x0001190a        0x6 
+ .text._ZNSt13bad_exceptionD0Ev
+                0x00011910       0x2a /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                0x00011910                std::bad_exception::~bad_exception()
+ *fill*         0x0001193a        0x6 
+ .text._ZN10__cxxabiv115__forced_unwindD2Ev
+                0x00011940        0x1 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                0x00011940                __cxxabiv1::__forced_unwind::~__forced_unwind()
+                0x00011940                __cxxabiv1::__forced_unwind::~__forced_unwind()
+ *fill*         0x00011941        0xf 
+ .text._ZN10__cxxabiv115__forced_unwindD0Ev
+                0x00011950       0x2a /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                0x00011950                __cxxabiv1::__forced_unwind::~__forced_unwind()
+ *fill*         0x0001197a        0x6 
+ .text._ZN10__cxxabiv119__foreign_exceptionD2Ev
+                0x00011980        0x1 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                0x00011980                __cxxabiv1::__foreign_exception::~__foreign_exception()
+                0x00011980                __cxxabiv1::__foreign_exception::~__foreign_exception()
+ *fill*         0x00011981        0xf 
+ .text._ZN10__cxxabiv119__foreign_exceptionD0Ev
+                0x00011990       0x2a /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                0x00011990                __cxxabiv1::__foreign_exception::~__foreign_exception()
+ *fill*         0x000119ba        0x6 
+ .text._ZGTtNKSt9exceptionD1Ev
+                0x000119c0        0x1 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                0x000119c0                transaction clone for std::exception::~exception() const
+ *fill*         0x000119c1        0xf 
+ .text._ZGTtNKSt9exception4whatEv
+                0x000119d0       0x1d /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                0x000119d0                transaction clone for std::exception::what() const
+ *fill*         0x000119ed        0x3 
+ .text._ZGTtNKSt13bad_exceptionD1Ev
+                0x000119f0        0x1 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                0x000119f0                transaction clone for std::bad_exception::~bad_exception() const
+ *fill*         0x000119f1        0xf 
+ .text._ZGTtNKSt13bad_exception4whatEv
+                0x00011a00       0x1d /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                0x00011a00                transaction clone for std::bad_exception::what() const
+ .text          0x00011a1d        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_term_handler.o)
+ .text          0x00011a1d        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_type.o)
+ *fill*         0x00011a1d        0x3 
+ .text.__cxa_current_exception_type
+                0x00011a20       0x37 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_type.o)
+                0x00011a20                __cxa_current_exception_type
+ *fill*         0x00011a57        0x9 
+ .text          0x00011a60     0x27e2 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2.o)
+                0x00013af0                _Unwind_GetGR
+                0x00013b40                _Unwind_GetCFA
+                0x00013b50                _Unwind_SetGR
+                0x00013bb0                _Unwind_GetIP
+                0x00013bc0                _Unwind_GetIPInfo
+                0x00013be0                _Unwind_SetIP
+                0x00013bf0                _Unwind_GetLanguageSpecificData
+                0x00013c00                _Unwind_GetRegionStart
+                0x00013c10                _Unwind_FindEnclosingFunction
+                0x00013c50                _Unwind_GetDataRelBase
+                0x00013c60                _Unwind_GetTextRelBase
+                0x00013c70                __frame_state_for
+                0x00013d70                _Unwind_RaiseException
+                0x00013f30                _Unwind_ForcedUnwind
+                0x00013fd0                _Unwind_Resume
+                0x00014080                _Unwind_Resume_or_Rethrow
+                0x00014140                _Unwind_DeleteException
+                0x00014160                _Unwind_Backtrace
+ *fill*         0x00014242        0xe 
+ .text          0x00014250     0x1dcd /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2-fde-dip.o)
+                0x00015660                __register_frame_info_bases
+                0x00015700                __register_frame_info
+                0x000157a0                __register_frame
+                0x000157e0                __register_frame_info_table_bases
+                0x00015880                __register_frame_info_table
+                0x00015920                __register_frame_table
+                0x000159c0                __deregister_frame_info_bases
+                0x00015af0                __deregister_frame_info
+                0x00015b00                __deregister_frame
+                0x00015b40                _Unwind_Find_FDE
+ .text          0x0001601d        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/crtendS.o
+ .text          0x0001601d        0x0 /lib/i386-linux-gnu/crtn.o
+ *(.gnu.warning)
+
+.fini           0x00016020       0x14
+ *(SORT_NONE(.fini))
+ .fini          0x00016020        0xf /lib/i386-linux-gnu/crti.o
+                0x00016020                _fini
+ .fini          0x0001602f        0x5 /lib/i386-linux-gnu/crtn.o
+                [!provide]                        PROVIDE (__etext = .)
+                [!provide]                        PROVIDE (_etext = .)
+                [!provide]                        PROVIDE (etext = .)
+                0x00017000                        . = ALIGN (CONSTANT (MAXPAGESIZE))
+                0x00017000                        . = SEGMENT_START ("rodata-segment", (ALIGN (CONSTANT (MAXPAGESIZE)) + (. & (CONSTANT (MAXPAGESIZE) - 0x1))))
+
+.rodata         0x00017000     0x1cb0
+ *(.rodata .rodata.* .gnu.linkonce.r.*)
+ .rodata.str1.1
+                0x00017000      0x11e build_l4d2/smsdk_ext.o
+                                0x127 (size before relaxing)
+ .rodata        0x0001711e        0xf build_l4d2/smsdk_ext.o
+                0x0001711e                typeinfo name for SDKExtension
+ .rodata._ZTSN8SourceMM10ISmmPluginE
+                0x0001712d       0x18 build_l4d2/smsdk_ext.o
+                0x0001712d                typeinfo name for SourceMM::ISmmPlugin
+ .rodata._ZTSN9SourceMod19IExtensionInterfaceE
+                0x00017145       0x22 build_l4d2/smsdk_ext.o
+                0x00017145                typeinfo name for SourceMod::IExtensionInterface
+ .rodata.str1.1
+                0x00017167       0xf5 build_l4d2/detours.o
+ .rodata.str1.1
+                0x0001725c      0x4be build_l4d2/defibfix.o
+                                0x4f5 (size before relaxing)
+ .rodata        0x0001771a        0xa build_l4d2/defibfix.o
+                0x0001771a                typeinfo name for DefibFix
+ *fill*         0x00017724       0x1c 
+ .rodata._ZTSN10__cxxabiv117__class_type_infoE
+                0x00017740       0x22 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(class_type_info.o)
+                0x00017740                typeinfo name for __cxxabiv1::__class_type_info
+ *fill*         0x00017762        0x2 
+ .rodata._ZL28read_encoded_value_with_basehjPKhPj
+                0x00017764       0x34 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+ *fill*         0x00017798        0x8 
+ .rodata._ZTSN10__cxxabiv120__si_class_type_infoE
+                0x000177a0       0x25 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(si_class_type_info.o)
+                0x000177a0                typeinfo name for __cxxabiv1::__si_class_type_info
+ *fill*         0x000177c5        0x3 
+ .rodata._ZTSSt9type_info
+                0x000177c8        0xd /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(tinfo.o)
+                0x000177c8                typeinfo name for std::type_info
+ *fill*         0x000177d5        0xb 
+ .rodata._ZTSN10__cxxabiv121__vmi_class_type_infoE
+                0x000177e0       0x26 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vmi_class_type_info.o)
+                0x000177e0                typeinfo name for __cxxabiv1::__vmi_class_type_info
+ .rodata._ZN9__gnu_cxx27__verbose_terminate_handlerEv.str1.1
+                0x00017806       0x2d /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vterminate.o)
+ *fill*         0x00017833        0x1 
+ .rodata._ZN9__gnu_cxx27__verbose_terminate_handlerEv.str1.4
+                0x00017834       0x62 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vterminate.o)
+ *fill*         0x00017896        0x2 
+ .rodata        0x00017898      0x7b4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(cp-demangle.o)
+ .rodata.str1.1
+                0x0001804c      0x5d2 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(cp-demangle.o)
+                                0x6b7 (size before relaxing)
+ *fill*         0x0001861e        0x2 
+ .rodata.str1.4
+                0x00018620      0x103 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(cp-demangle.o)
+ *fill*         0x00018723        0x1 
+ .rodata._ZNK9__gnu_cxx24__concurrence_lock_error4whatEv.str1.4
+                0x00018724       0x24 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .rodata._ZNK9__gnu_cxx26__concurrence_unlock_error4whatEv.str1.4
+                0x00018748       0x26 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ *fill*         0x0001876e       0x12 
+ .rodata._ZTSN9__gnu_cxx24__concurrence_lock_errorE
+                0x00018780       0x27 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+                0x00018780                typeinfo name for __gnu_cxx::__concurrence_lock_error
+ *fill*         0x000187a7       0x19 
+ .rodata._ZTSN9__gnu_cxx26__concurrence_unlock_errorE
+                0x000187c0       0x29 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+                0x000187c0                typeinfo name for __gnu_cxx::__concurrence_unlock_error
+ .rodata._ZNKSt9exception4whatEv.str1.1
+                0x000187e9        0xf /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+ .rodata._ZNKSt13bad_exception4whatEv.str1.1
+                0x000187f8       0x13 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+ *fill*         0x0001880b        0x1 
+ .rodata._ZTSSt9exception
+                0x0001880c        0xd /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                0x0001880c                typeinfo name for std::exception
+ *fill*         0x00018819        0x3 
+ .rodata._ZTSSt13bad_exception
+                0x0001881c       0x12 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                0x0001881c                typeinfo name for std::bad_exception
+ *fill*         0x0001882e       0x12 
+ .rodata._ZTSN10__cxxabiv115__forced_unwindE
+                0x00018840       0x20 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                0x00018840                typeinfo name for __cxxabiv1::__forced_unwind
+ .rodata._ZTSN10__cxxabiv119__foreign_exceptionE
+                0x00018860       0x24 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                0x00018860                typeinfo name for __cxxabiv1::__foreign_exception
+ .rodata        0x00018884      0x3f0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2.o)
+ .rodata        0x00018c74       0x3c /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2-fde-dip.o)
+
+.stapsdt.base   0x00018cb0        0x1
+ .stapsdt.base  0x00018cb0        0x1 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_catch.o)
+                0x00018cb0                _.stapsdt.base
+
+.rodata1
+ *(.rodata1)
+
+.eh_frame_hdr   0x00018cb4      0x9fc
+ *(.eh_frame_hdr)
+ .eh_frame_hdr  0x00018cb4      0x9fc build_l4d2/smsdk_ext.o
+                0x00018cb4                __GNU_EH_FRAME_HDR
+ *(.eh_frame_entry .eh_frame_entry.*)
+
+.eh_frame       0x000196b0     0x4b50
+ *(.eh_frame)
+ .eh_frame      0x000196b0       0x3c /lib/i386-linux-gnu/crti.o
+                                 0x40 (size before relaxing)
+ .eh_frame      0x000196ec       0x14 /lib/i386-linux-gnu/crti.o
+                                 0x2c (size before relaxing)
+ .eh_frame      0x00019700      0x880 build_l4d2/smsdk_ext.o
+                                0x898 (size before relaxing)
+ .eh_frame      0x00019f80      0x1fc build_l4d2/detours.o
+                                0x214 (size before relaxing)
+ .eh_frame      0x0001a17c      0x1d0 build_l4d2/defibfix.o
+                                0x328 (size before relaxing)
+ .eh_frame      0x0001a34c       0xec build_l4d2/asm.o
+                                0x104 (size before relaxing)
+ .eh_frame      0x0001a438      0x1b8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(class_type_info.o)
+                                0x1e4 (size before relaxing)
+ .eh_frame      0x0001a5f0       0x24 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(del_ops.o)
+                                 0x50 (size before relaxing)
+ .eh_frame      0x0001a614      0x114 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_catch.o)
+                                0x140 (size before relaxing)
+ .eh_frame      0x0001a728       0x40 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_globals.o)
+                                 0x6c (size before relaxing)
+ .eh_frame      0x0001a768      0x3ec /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+                                0x44c (size before relaxing)
+ .eh_frame      0x0001ab54       0xf4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o)
+                                0x17c (size before relaxing)
+ .eh_frame      0x0001ac48       0xd0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_throw.o)
+                                0x110 (size before relaxing)
+ .eh_frame      0x0001ad18      0x18c /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(si_class_type_info.o)
+                                0x1b8 (size before relaxing)
+ .eh_frame      0x0001aea4       0xac /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(tinfo.o)
+                                 0xd8 (size before relaxing)
+ .eh_frame      0x0001af50      0x228 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vmi_class_type_info.o)
+                                0x268 (size before relaxing)
+ .eh_frame      0x0001b178       0x50 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vterminate.o)
+                                 0x9c (size before relaxing)
+ .eh_frame      0x0001b1c8     0x1a80 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(cp-demangle.o)
+                               0x1afc (size before relaxing)
+ .eh_frame      0x0001cc48      0x350 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+                                0x3b0 (size before relaxing)
+ .eh_frame      0x0001cf98       0x38 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_call.o)
+                                 0x64 (size before relaxing)
+ .eh_frame      0x0001cfd0      0x1d8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                                0x218 (size before relaxing)
+ .eh_frame      0x0001d1a8       0x24 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_type.o)
+                                 0x50 (size before relaxing)
+ .eh_frame      0x0001d1cc      0x818 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2.o)
+                                0x894 (size before relaxing)
+ .eh_frame      0x0001d9e4      0x818 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2-fde-dip.o)
+                                0x894 (size before relaxing)
+ .eh_frame      0x0001e1fc        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/crtendS.o
+ *(.eh_frame.*)
+
+.sframe
+ *(.sframe)
+ *(.sframe.*)
+
+.gcc_except_table
+                0x0001e200      0x110
+ *(.gcc_except_table .gcc_except_table.*)
+ .gcc_except_table
+                0x0001e200       0x40 build_l4d2/detours.o
+ .gcc_except_table.__gxx_personality_v0
+                0x0001e240       0x28 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+ .gcc_except_table.__cxa_call_unexpected
+                0x0001e268       0x2c /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+ .gcc_except_table._ZN10__cxxabiv111__terminateEPFvvE
+                0x0001e294       0x1c /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o)
+ .gcc_except_table._ZN9__gnu_cxx27__verbose_terminate_handlerEv
+                0x0001e2b0       0x38 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vterminate.o)
+ .gcc_except_table._ZN12_GLOBAL__N_14pool4freeEPv.constprop.0
+                0x0001e2e8        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .gcc_except_table._ZN12_GLOBAL__N_14pool8allocateEj.constprop.0
+                0x0001e2f4        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .gcc_except_table.__cxa_allocate_exception
+                0x0001e300        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .gcc_except_table.__cxa_free_exception
+                0x0001e304        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .gcc_except_table.__cxa_allocate_dependent_exception
+                0x0001e308        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .gcc_except_table.__cxa_free_dependent_exception
+                0x0001e30c        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+
+.gnu_extab
+ *(.gnu_extab*)
+
+.exception_ranges
+ *(.exception_ranges*)
+                0x0001f2d0                        . = DATA_SEGMENT_ALIGN (CONSTANT (MAXPAGESIZE), CONSTANT (COMMONPAGESIZE))
+
+.eh_frame
+ *(.eh_frame)
+ *(.eh_frame.*)
+
+.sframe
+ *(.sframe)
+ *(.sframe.*)
+
+.gnu_extab
+ *(.gnu_extab)
+
+.gcc_except_table
+ *(.gcc_except_table .gcc_except_table.*)
+
+.exception_ranges
+ *(.exception_ranges*)
+
+.tdata
+ *(.tdata .tdata.* .gnu.linkonce.td.*)
+
+.tbss           0x0001f2d0        0x8
+ *(.tbss .tbss.* .gnu.linkonce.tb.*)
+ .tbss._ZZN12_GLOBAL__N_110get_globalEvE6global
+                0x0001f2d0        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_globals.o)
+ *(.tcommon)
+
+.preinit_array
+ *(.preinit_array)
+
+.init_array     0x0001f2d0        0xc
+ *(SORT_BY_INIT_PRIORITY(.init_array.*) SORT_BY_INIT_PRIORITY(.ctors.*))
+ *(.init_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .ctors)
+ .init_array    0x0001f2d0        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/crtbeginS.o
+ .init_array    0x0001f2d4        0x4 build_l4d2/defibfix.o
+ .init_array    0x0001f2d8        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+
+.fini_array     0x0001f2dc        0x4
+ *(SORT_BY_INIT_PRIORITY(.fini_array.*) SORT_BY_INIT_PRIORITY(.dtors.*))
+ *(.fini_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .dtors)
+ .fini_array    0x0001f2dc        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/crtbeginS.o
+
+.ctors
+ *crtbegin.o(.ctors)
+ *crtbegin?.o(.ctors)
+ *(EXCLUDE_FILE(*crtend?.o *crtend.o) .ctors)
+ *(SORT_BY_NAME(.ctors.*))
+ *(.ctors)
+
+.dtors
+ *crtbegin.o(.dtors)
+ *crtbegin?.o(.dtors)
+ *(EXCLUDE_FILE(*crtend?.o *crtend.o) .dtors)
+ *(SORT_BY_NAME(.dtors.*))
+ *(.dtors)
+
+.jcr
+ *(.jcr)
+
+.data.rel.ro    0x0001f2e0      0xbd8
+ *(.data.rel.ro.local* .gnu.linkonce.d.rel.ro.local.*)
+ .data.rel.ro.local
+                0x0001f2e0      0x828 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(cp-demangle.o)
+ *(.data.rel.ro .data.rel.ro.* .gnu.linkonce.d.rel.ro.*)
+ .data.rel.ro   0x0001fb08        0x0 /lib/i386-linux-gnu/crti.o
+ .data.rel.ro   0x0001fb08      0x118 build_l4d2/smsdk_ext.o
+                0x0001fb08                vtable for SDKExtension
+                0x0001fc00                typeinfo for SDKExtension
+ .data.rel.ro._ZTIN8SourceMM10ISmmPluginE
+                0x0001fc20        0x8 build_l4d2/smsdk_ext.o
+                0x0001fc20                typeinfo for SourceMM::ISmmPlugin
+ .data.rel.ro._ZTIN9SourceMod19IExtensionInterfaceE
+                0x0001fc28        0x8 build_l4d2/smsdk_ext.o
+                0x0001fc28                typeinfo for SourceMod::IExtensionInterface
+ .data.rel.ro   0x0001fc30      0x104 build_l4d2/defibfix.o
+                0x0001fc30                vtable for DefibFix
+                0x0001fd28                typeinfo for DefibFix
+ .data.rel.ro._ZTIN10__cxxabiv117__class_type_infoE
+                0x0001fd34        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(class_type_info.o)
+                0x0001fd34                typeinfo for __cxxabiv1::__class_type_info
+ .data.rel.ro._ZTVN10__cxxabiv117__class_type_infoE
+                0x0001fd40       0x2c /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(class_type_info.o)
+                0x0001fd40                vtable for __cxxabiv1::__class_type_info
+ .data.rel.ro._ZTIN10__cxxabiv120__si_class_type_infoE
+                0x0001fd6c        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(si_class_type_info.o)
+                0x0001fd6c                typeinfo for __cxxabiv1::__si_class_type_info
+ .data.rel.ro._ZTVN10__cxxabiv120__si_class_type_infoE
+                0x0001fd78       0x2c /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(si_class_type_info.o)
+                0x0001fd78                vtable for __cxxabiv1::__si_class_type_info
+ .data.rel.ro._ZTISt9type_info
+                0x0001fda4        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(tinfo.o)
+                0x0001fda4                typeinfo for std::type_info
+ .data.rel.ro._ZTVSt9type_info
+                0x0001fdac       0x20 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(tinfo.o)
+                0x0001fdac                vtable for std::type_info
+ .data.rel.ro._ZTIN10__cxxabiv121__vmi_class_type_infoE
+                0x0001fdcc        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vmi_class_type_info.o)
+                0x0001fdcc                typeinfo for __cxxabiv1::__vmi_class_type_info
+ .data.rel.ro._ZTVN10__cxxabiv121__vmi_class_type_infoE
+                0x0001fdd8       0x2c /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vmi_class_type_info.o)
+                0x0001fdd8                vtable for __cxxabiv1::__vmi_class_type_info
+ .data.rel.ro._ZTIN9__gnu_cxx24__concurrence_lock_errorE
+                0x0001fe04        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+                0x0001fe04                typeinfo for __gnu_cxx::__concurrence_lock_error
+ .data.rel.ro._ZTIN9__gnu_cxx26__concurrence_unlock_errorE
+                0x0001fe10        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+                0x0001fe10                typeinfo for __gnu_cxx::__concurrence_unlock_error
+ .data.rel.ro._ZTVN9__gnu_cxx24__concurrence_lock_errorE
+                0x0001fe1c       0x14 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+                0x0001fe1c                vtable for __gnu_cxx::__concurrence_lock_error
+ .data.rel.ro._ZTVN9__gnu_cxx26__concurrence_unlock_errorE
+                0x0001fe30       0x14 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+                0x0001fe30                vtable for __gnu_cxx::__concurrence_unlock_error
+ .data.rel.ro._ZTISt9exception
+                0x0001fe44        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                0x0001fe44                typeinfo for std::exception
+ .data.rel.ro._ZTISt13bad_exception
+                0x0001fe4c        0xc /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                0x0001fe4c                typeinfo for std::bad_exception
+ .data.rel.ro._ZTIN10__cxxabiv115__forced_unwindE
+                0x0001fe58        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                0x0001fe58                typeinfo for __cxxabiv1::__forced_unwind
+ .data.rel.ro._ZTIN10__cxxabiv119__foreign_exceptionE
+                0x0001fe60        0x8 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                0x0001fe60                typeinfo for __cxxabiv1::__foreign_exception
+ .data.rel.ro._ZTVSt9exception
+                0x0001fe68       0x14 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                0x0001fe68                vtable for std::exception
+ .data.rel.ro._ZTVSt13bad_exception
+                0x0001fe7c       0x14 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                0x0001fe7c                vtable for std::bad_exception
+ .data.rel.ro._ZTVN10__cxxabiv115__forced_unwindE
+                0x0001fe90       0x14 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                0x0001fe90                vtable for __cxxabiv1::__forced_unwind
+ .data.rel.ro._ZTVN10__cxxabiv119__foreign_exceptionE
+                0x0001fea4       0x14 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+                0x0001fea4                vtable for __cxxabiv1::__foreign_exception
+
+.dynamic        0x0001feb8      0x108
+ *(.dynamic)
+ .dynamic       0x0001feb8      0x108 /lib/i386-linux-gnu/crti.o
+                0x0001feb8                _DYNAMIC
+
+.got            0x0001ffc0       0x34
+ *(.got)
+ .got           0x0001ffc0       0x34 /lib/i386-linux-gnu/crti.o
+ *(.igot)
+                0x0001fff4                        . = DATA_SEGMENT_RELRO_END (., (SIZEOF (.got.plt) >= 0xc)?0xc:0x0)
+
+.got.plt        0x0001fff4       0x78
+ *(.got.plt)
+ .got.plt       0x0001fff4       0x78 /lib/i386-linux-gnu/crti.o
+                0x0001fff4                _GLOBAL_OFFSET_TABLE_
+ *(.igot.plt)
+
+.data           0x0002006c       0x18
+ *(.data .data.* .gnu.linkonce.d.*)
+ .data          0x0002006c        0x0 /lib/i386-linux-gnu/crti.o
+ .data          0x0002006c        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/crtbeginS.o
+ .data.rel.local
+                0x0002006c        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/crtbeginS.o
+                0x0002006c                __dso_handle
+ .data.DW.ref.__gxx_personality_v0
+                0x00020070        0x4 build_l4d2/detours.o
+                0x00020070                DW.ref.__gxx_personality_v0
+ .data          0x00020074        0x4 build_l4d2/defibfix.o
+                0x00020074                g_pExtensionIface
+ .data          0x00020078        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(class_type_info.o)
+ .data          0x00020078        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(del_ops.o)
+ .data          0x00020078        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_catch.o)
+ .data          0x00020078        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_globals.o)
+ .data          0x00020078        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+ .data          0x00020078        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o)
+ .data          0x00020078        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_throw.o)
+ .data          0x00020078        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_unex_handler.o)
+ .data.rel._ZN10__cxxabiv120__unexpected_handlerE
+                0x00020078        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_unex_handler.o)
+                0x00020078                __cxxabiv1::__unexpected_handler
+ .data          0x0002007c        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(si_class_type_info.o)
+ .data          0x0002007c        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(tinfo.o)
+ .data          0x0002007c        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vmi_class_type_info.o)
+ .data          0x0002007c        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vterminate.o)
+ .data.rel.local.DW.ref._ZTISt9exception
+                0x0002007c        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vterminate.o)
+                0x0002007c                DW.ref._ZTISt9exception
+ .data          0x00020080        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(cp-demangle.o)
+ .data          0x00020080        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .data          0x00020080        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_call.o)
+ .data          0x00020080        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+ .data          0x00020080        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_term_handler.o)
+ .data.rel._ZN10__cxxabiv119__terminate_handlerE
+                0x00020080        0x4 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_term_handler.o)
+                0x00020080                __cxxabiv1::__terminate_handler
+ .data          0x00020084        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_type.o)
+ .data          0x00020084        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2.o)
+ .data          0x00020084        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2-fde-dip.o)
+ .data          0x00020084        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/crtendS.o
+ .data          0x00020084        0x0 /lib/i386-linux-gnu/crtn.o
+
+.tm_clone_table
+                0x00020084        0x0
+ .tm_clone_table
+                0x00020084        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/crtbeginS.o
+ .tm_clone_table
+                0x00020084        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/crtendS.o
+
+.data1
+ *(.data1)
+                0x00020084                        PROVIDE (_edata = .)
+                [!provide]                        PROVIDE (edata = .)
+                0x00020084                        . = .
+                0x00020084                        PROVIDE (__bss_start = .)
+
+.bss            0x000200a0      0x124
+ *(.dynbss)
+ .dynbss        0x000200a0        0x0 /lib/i386-linux-gnu/crti.o
+ *(.bss .bss.* .gnu.linkonce.b.*)
+ .bss           0x000200a0        0x0 /lib/i386-linux-gnu/crti.o
+ .bss           0x000200a0        0x1 /usr/bin/../lib/gcc/i686-linux-gnu/12/crtbeginS.o
+ *fill*         0x000200a1        0x3 
+ .bss           0x000200a4       0x38 build_l4d2/smsdk_ext.o
+                0x000200a4                myself
+                0x000200a8                g_pShareSys
+                0x000200ac                sharesys
+                0x000200b0                g_pSM
+                0x000200b4                smutils
+                0x000200b8                playerhelpers
+                0x000200bc                gameconfs
+                0x000200c0                gamehelpers
+                0x000200c4                g_PLID
+                0x000200c8                g_PLAPI
+                0x000200cc                g_SHPtr
+                0x000200d0                g_SMAPI
+                0x000200d4                engine
+                0x000200d8                gamedll
+ .bss           0x000200dc        0x8 build_l4d2/detours.o
+                0x000200dc                CDetourManager::spengine
+                0x000200e0                CDetourManager::gameconf
+ *fill*         0x000200e4        0x4 
+ .bss           0x000200e8       0x5c build_l4d2/defibfix.o
+                0x000200fc                hg_getPlayer
+                0x00020100                hg_defibStart
+                0x00020104                hg_defibEnd
+                0x00020108                hg_deadPlayer
+                0x0002010c                CBaseEntity__SetAbsOrigin
+                0x00020110                hg_conf
+                0x00020114                gameents
+                0x00020118                g_DefibFix
+                0x0002012c                HxPlayerSpawn_Actual
+                0x00020130                HxDefibStartClass::HxDefibStart_Actual
+                0x00020138                HxDefibEndClass::HxDefibEnd_Actual
+                0x00020140                HxDeathModel_Actual
+ .bss           0x00020144        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(class_type_info.o)
+ .bss           0x00020144        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(del_ops.o)
+ .bss           0x00020144        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_catch.o)
+ .bss           0x00020144        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_globals.o)
+ .bss           0x00020144        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_personality.o)
+ .bss           0x00020144        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_terminate.o)
+ .bss           0x00020144        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_throw.o)
+ .bss           0x00020144        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_unex_handler.o)
+ .bss           0x00020144        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(si_class_type_info.o)
+ .bss           0x00020144        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(tinfo.o)
+ .bss           0x00020144        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vmi_class_type_info.o)
+ .bss           0x00020144        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vterminate.o)
+ .bss._ZZN9__gnu_cxx27__verbose_terminate_handlerEvE11terminating
+                0x00020144        0x1 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(vterminate.o)
+ .bss           0x00020145        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(cp-demangle.o)
+ .bss           0x00020145        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ *fill*         0x00020145       0x1b 
+ .bss._ZN12_GLOBAL__N_114emergency_poolE
+                0x00020160       0x24 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_alloc.o)
+ .bss           0x00020184        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_call.o)
+ .bss           0x00020184        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_exception.o)
+ .bss           0x00020184        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_term_handler.o)
+ .bss           0x00020184        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_type.o)
+ .bss           0x00020184       0x16 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2.o)
+ *fill*         0x0002019a        0x2 
+ .bss           0x0002019c       0x28 /usr/bin/../lib/gcc/i686-linux-gnu/12/libgcc_eh.a(unwind-dw2-fde-dip.o)
+ .bss           0x000201c4        0x0 /usr/bin/../lib/gcc/i686-linux-gnu/12/crtendS.o
+ .bss           0x000201c4        0x0 /lib/i386-linux-gnu/crtn.o
+ *(COMMON)
+                0x000201c4                        . = ALIGN ((. != 0x0)?0x4:0x1)
+                0x000201c4                        . = ALIGN (0x4)
+                0x000201c4                        . = SEGMENT_START ("ldata-segment", .)
+                0x000201c4                        . = ALIGN (0x4)
+                0x000201c4                        PROVIDE (_end = .)
+                [!provide]                        PROVIDE (end = .)
+                0x000201c4                        . = DATA_SEGMENT_END (.)
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x00000000       0x43
+ *(.comment)
+ .comment       0x00000000       0x27 /usr/bin/../lib/gcc/i686-linux-gnu/12/crtbeginS.o
+                                 0x28 (size before relaxing)
+ .comment       0x00000027       0x1c build_l4d2/smsdk_ext.o
+                                 0x1d (size before relaxing)
+ .comment       0x00000043       0x1d build_l4d2/detours.o
+ .comment       0x00000043       0x1d build_l4d2/defibfix.o
+ .comment       0x00000043       0x1d build_l4d2/asm.o
+ .comment       0x00000043       0x28 /usr/bin/../lib/gcc/i686-linux-gnu/12/crtendS.o
+
+.note.stapsdt   0x00000000       0xc4
+ .note.stapsdt  0x00000000       0x44 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_catch.o)
+ .note.stapsdt  0x00000044       0x80 /usr/bin/../lib/gcc/i686-linux-gnu/12/libstdc++.a(eh_throw.o)
+
+.gnu.build.attributes
+ *(.gnu.build.attributes .gnu.build.attributes.*)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges
+ *(.debug_aranges)
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info
+ *(.debug_info .gnu.linkonce.wi.*)
+
+.debug_abbrev
+ *(.debug_abbrev)
+
+.debug_line
+ *(.debug_line .debug_line.* .debug_line_end)
+
+.debug_frame
+ *(.debug_frame)
+
+.debug_str
+ *(.debug_str)
+
+.debug_loc
+ *(.debug_loc)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges
+ *(.debug_ranges)
+
+.debug_addr
+ *(.debug_addr)
+
+.debug_line_str
+ *(.debug_line_str)
+
+.debug_loclists
+ *(.debug_loclists)
+
+.debug_macro
+ *(.debug_macro)
+
+.debug_names
+ *(.debug_names)
+
+.debug_rnglists
+ *(.debug_rnglists)
+
+.debug_str_offsets
+ *(.debug_str_offsets)
+
+.debug_sup
+ *(.debug_sup)
+
+.gnu.attributes
+ *(.gnu.attributes)
+
+/DISCARD/
+ *(.note.GNU-stack)
+ *(.gnu_debuglink)
+ *(.gnu.lto_*)
+OUTPUT(defibfix.ext.so elf32-i386)

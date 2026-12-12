@@ -1,0 +1,93 @@
+make debug
+1. ELF
+file defibfix.ext.so
+defibfix.ext.so: ELF 32-bit LSB shared object, Intel 80386, version 1 (SYSV), dynamically linked, BuildID[sha1]=3eaa193b39816c335407553e690ef7d41691664c, not stripped
+2. NEEDED + RPATH
+readelf -d defibfix.ext.so | grep NEEDED
+ 0x00000001 (NEEDED)                     Shared library: [libvstdlib_srv.so]
+ 0x00000001 (NEEDED)                     Shared library: [libtier0_srv.so]
+ 0x00000001 (NEEDED)                     Shared library: [libm.so.6]
+ 0x00000001 (NEEDED)                     Shared library: [libc.so.6]
+ 0x00000001 (NEEDED)                     Shared library: [ld-linux.so.2]
+readelf -d defibfix.ext.so | grep -qE 'RPATH|RUNPATH' || echo "  (no RPATH/RUNPATH OK)"
+  (no RPATH/RUNPATH OK)
+3. Exports
+nm -D --defined-only --demangle defibfix.ext.so
+00002ef0 T CreateInterface_MMS
+00002700 T GetSMExtAPI
+00003c10 T operator delete[](void*)
+00003be0 T operator delete(void*)
+00003bb0 T operator new[](unsigned int)
+00003b80 T operator new(unsigned int)
+00020084 B __bss_start
+00020084 D _edata
+000201c4 B _end
+4. C++ runtime leak check
+nm -D --defined-only defibfix.ext.so | grep -E '__cxa_[^f]|_Unwind_|__gxx_|_ZTI|_ZTV' \
+  && echo "  LEAK!" || echo "  OK: C++ runtime hidden"
+  OK: C++ runtime hidden
+5. Undefined
+nm -D --undefined-only --demangle defibfix.ext.so | sort
+         U ___tls_get_addr@GLIBC_2.3
+         U __errno_location@GLIBC_2.0
+         U _dl_find_object@GLIBC_2.35
+         U abort@GLIBC_2.0
+         U fprintf@GLIBC_2.0
+         U fputc@GLIBC_2.0
+         U fputs@GLIBC_2.0
+         U free@GLIBC_2.0
+         U fwrite@GLIBC_2.0
+         U malloc@GLIBC_2.0
+         U memcpy@GLIBC_2.0
+         U memset@GLIBC_2.0
+         U mprotect@GLIBC_2.0
+         U pthread_mutex_lock@GLIBC_2.0
+         U pthread_mutex_unlock@GLIBC_2.0
+         U realloc@GLIBC_2.0
+         U snprintf@GLIBC_2.0
+         U sprintf@GLIBC_2.0
+         U stderr@GLIBC_2.0
+         U strcmp@GLIBC_2.0
+         U strerror@GLIBC_2.0
+         U strlen@GLIBC_2.0
+         U strncmp@GLIBC_2.0
+         U sysconf@GLIBC_2.0
+         U vsnprintf@GLIBC_2.0
+         w _ITM_deregisterTMCloneTable
+         w _ITM_registerTMCloneTable
+         w __cxa_finalize@GLIBC_2.1.3
+         w __gmon_start__
+         w __pthread_key_create@GLIBC_2.34
+         w pthread_once@GLIBC_2.34
+6. GLIBC
+objdump -T defibfix.ext.so | grep -oE 'GLIBC(XX)?_[0-9.]+' | sort -uV
+GLIBC_2.0
+GLIBC_2.1.3
+GLIBC_2.3
+GLIBC_2.34
+GLIBC_2.35
+7. Size
+size -A defibfix.ext.so | grep -E '\.(text|rodata|data|bss|eh_frame)'
+.text                 81453     8688
+.rodata                7344    94208
+.eh_frame_hdr          2556   101556
+.eh_frame             19280   104112
+.data.rel.ro           3032   127712
+.data                    24   131180
+.bss                    292   131232
+du -h defibfix.ext.so
+160K	defibfix.ext.so
+Load (ldd -r)
+LD_LIBRARY_PATH=. ldd -r defibfix.ext.so
+	linux-gate.so.1 (0xb7f1a000)
+	libvstdlib_srv.so => ./libvstdlib_srv.so (0xb7e03000)
+	libtier0_srv.so => ./libtier0_srv.so (0xb7dcf000)
+	libm.so.6 => /lib/i386-linux-gnu/libm.so.6 (0xb7cb8000)
+	libc.so.6 => /lib/i386-linux-gnu/libc.so.6 (0xb7a90000)
+	/lib/ld-linux.so.2 (0xb7f1c000)
+	libdl.so.2 => /lib/i386-linux-gnu/libdl.so.2 (0xb7a8b000)
+	libstdc++.so.6 => /lib/i386-linux-gnu/libstdc++.so.6 (0xb786b000)
+	libpthread.so.0 => /lib/i386-linux-gnu/libpthread.so.0 (0xb7866000)
+	librt.so.1 => /lib/i386-linux-gnu/librt.so.1 (0xb7861000)
+	libgcc_s.so.1 => /lib/i386-linux-gnu/libgcc_s.so.1 (0xb7838000)
+
