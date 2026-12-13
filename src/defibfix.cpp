@@ -160,32 +160,32 @@ DETOUR_DECL_STATIC1(HxPlayerSpawn, void *, int, character)
 	return DETOUR_STATIC_CALL(HxPlayerSpawn)(character);
 }
 
-DETOUR_DECL_MEMBER4(HxDefibStart, void, int, reserved, void *, player, void *, entity, float, reserved2)
+DETOUR_DECL_MEMBER4(HxDefibStart, void, int, actionType, void *, pPlayer, void *, pEntity, float, fArg)
 {
 #if HX_LOG
-	g_pSM->LogMessage(myself, "HxDefibStart: reserved=%d player=%p entity=%p reserved2=%f", reserved, player, entity, reserved2);
+	g_pSM->LogMessage(myself, "HxDefibStart: pPlayer=%p pEntity=%p", pPlayer, pEntity);
 #endif
 
-	if (!entity)
+	if (!pEntity)
 	{
 #if HX_LOG
-		g_pSM->LogMessage(myself, "HxDefibStart entity=0 return");
+		g_pSM->LogMessage(myself, "HxDefibStart pEntity=0 return");
 #endif
 		return;
 	}
 
-	edict_t *edict = gameents->BaseEntityToEdict((CBaseEntity *)entity);
+	edict_t *edict = gameents->BaseEntityToEdict((CBaseEntity *)pEntity);
 
 	if (edict)
 	{
 #if HX_LOG
-		g_pSM->LogMessage(myself, "HxDefibStart: edict=%p idx=%d", edict, gamehelpers->IndexOfEdict(edict));
+		g_pSM->LogMessage(myself, "HxDefibStart: edict=%p idx=%d", (void *)edict, gamehelpers->IndexOfEdict(edict));
 #endif
 
 		if (g_DefibFix.GetCandidate() == -1)
 		{
 #if HX_LOG
-			g_pSM->LogMessage(myself, "Труп удаляется %d", edict);
+			g_pSM->LogMessage(myself, "Труп удаляется %p", (void *)edict);
 #endif
 			engine->RemoveEdict(edict);
 			return;
@@ -195,13 +195,13 @@ DETOUR_DECL_MEMBER4(HxDefibStart, void, int, reserved, void *, player, void *, e
 #if HX_LOG
 	else
 	{
-		g_pSM->LogMessage(myself, "HxDefibStart: edict=NULL (entity=%p)", entity);
+		g_pSM->LogMessage(myself, "HxDefibStart: edict=NULL (pEntity=%p)", pEntity);
 	}
 
-	g_pSM->LogMessage(myself, "HxDefibStart passthru: reserved=%d player=%p entity=%p reserved2=%f", reserved, player, entity, reserved2);
+	g_pSM->LogMessage(myself, "HxDefibStart passthru: pPlayer=%p pEntity=%p", pPlayer, pEntity);
 #endif
 
-	DETOUR_MEMBER_CALL(HxDefibStart)(reserved, player, entity, reserved2);
+	DETOUR_MEMBER_CALL(HxDefibStart)(actionType, pPlayer, pEntity, fArg);
 }
 
 DETOUR_DECL_MEMBER2(HxDefibEnd, void, void *, player, void *, entity)
@@ -223,7 +223,7 @@ DETOUR_DECL_MEMBER2(HxDefibEnd, void, void *, player, void *, entity)
 	if (edict)
 	{
 #if HX_LOG
-		g_pSM->LogMessage(myself, "HxDefibEnd: edict=%d", edict);
+		g_pSM->LogMessage(myself, "HxDefibEnd: edict=%p", (void *)edict);
 #endif
 		g_DefibFix.iDefib = 1;
 	}
@@ -242,7 +242,7 @@ DETOUR_DECL_MEMBER2(HxDefibEnd, void, void *, player, void *, entity)
 DETOUR_DECL_STATIC1(HxDeathModel, CBaseEntity *, void *, bplayer)
 {
 #if HX_LOG
-	g_pSM->LogMessage(myself, "HxDeathModel enter");
+	g_pSM->LogMessage(myself, "HxDeathModel: enter");
 #endif
 
 	if (!bplayer)
@@ -281,7 +281,7 @@ DETOUR_DECL_STATIC1(HxDeathModel, CBaseEntity *, void *, bplayer)
 #if HX_LOG
 	else
 	{
-		g_pSM->LogMessage(myself, "HxDeathModel: result=0 (bplayer=%p, edict=%p, client=%d)", bplayer, pEdict, client);
+		g_pSM->LogMessage(myself, "HxDeathModel: result=0 (bplayer=%p, edict=%p, client=%d)", bplayer, (void *)pEdict, client);
 	}
 
 #endif
