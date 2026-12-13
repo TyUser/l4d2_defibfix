@@ -1,7 +1,7 @@
 make debug
 1. ELF
 file defibfix.ext.so
-defibfix.ext.so: ELF 32-bit LSB shared object, Intel 80386, version 1 (SYSV), dynamically linked, BuildID[sha1]=3eaa193b39816c335407553e690ef7d41691664c, not stripped
+defibfix.ext.so: ELF 32-bit LSB shared object, Intel 80386, version 1 (SYSV), dynamically linked, BuildID[sha1]=f28044a409907dad6eac93551056dd906eb9712b, not stripped
 2. NEEDED + RPATH
 readelf -d defibfix.ext.so | grep NEEDED
  0x00000001 (NEEDED)                     Shared library: [libvstdlib_srv.so]
@@ -19,9 +19,9 @@ nm -D --defined-only --demangle defibfix.ext.so
 00003be0 T operator delete(void*)
 00003bb0 T operator new[](unsigned int)
 00003b80 T operator new(unsigned int)
-00020084 B __bss_start
-00020084 D _edata
-000201c4 B _end
+0001f084 B __bss_start
+0001f084 D _edata
+0001f1c4 B _end
 4. C++ runtime leak check
 nm -D --defined-only defibfix.ext.so | grep -E '__cxa_[^f]|_Unwind_|__gxx_|_ZTI|_ZTV' \
   && echo "  LEAK!" || echo "  OK: C++ runtime hidden"
@@ -68,26 +68,25 @@ GLIBC_2.34
 GLIBC_2.35
 7. Size
 size -A defibfix.ext.so | grep -E '\.(text|rodata|data|bss|eh_frame)'
-.text                 81453     8688
-.rodata                7344    94208
-.eh_frame_hdr          2556   101556
-.eh_frame             19280   104112
-.data.rel.ro           3032   127712
-.data                    24   131180
-.bss                    292   131232
+.text                 81341     8688
+.rodata                7248    90112
+.eh_frame_hdr          2556    97364
+.eh_frame             19280    99920
+.data.rel.ro           3032   123616
+.data                    24   127084
+.bss                    292   127136
 du -h defibfix.ext.so
-160K	defibfix.ext.so
+152K	defibfix.ext.so
 Load (ldd -r)
 LD_LIBRARY_PATH=. ldd -r defibfix.ext.so
-	linux-gate.so.1 (0xb7f1a000)
-	libvstdlib_srv.so => ./libvstdlib_srv.so (0xb7e03000)
-	libtier0_srv.so => ./libtier0_srv.so (0xb7dcf000)
-	libm.so.6 => /lib/i386-linux-gnu/libm.so.6 (0xb7cb8000)
-	libc.so.6 => /lib/i386-linux-gnu/libc.so.6 (0xb7a90000)
-	/lib/ld-linux.so.2 (0xb7f1c000)
-	libdl.so.2 => /lib/i386-linux-gnu/libdl.so.2 (0xb7a8b000)
-	libstdc++.so.6 => /lib/i386-linux-gnu/libstdc++.so.6 (0xb786b000)
-	libpthread.so.0 => /lib/i386-linux-gnu/libpthread.so.0 (0xb7866000)
-	librt.so.1 => /lib/i386-linux-gnu/librt.so.1 (0xb7861000)
-	libgcc_s.so.1 => /lib/i386-linux-gnu/libgcc_s.so.1 (0xb7838000)
-
+	linux-gate.so.1 (0xb7f0f000)
+	libvstdlib_srv.so => ./libvstdlib_srv.so (0xb7df9000)
+	libtier0_srv.so => ./libtier0_srv.so (0xb7dc5000)
+	libm.so.6 => /lib/i386-linux-gnu/libm.so.6 (0xb7cae000)
+	libc.so.6 => /lib/i386-linux-gnu/libc.so.6 (0xb7a86000)
+	/lib/ld-linux.so.2 (0xb7f11000)
+	libdl.so.2 => /lib/i386-linux-gnu/libdl.so.2 (0xb7a81000)
+	libstdc++.so.6 => /lib/i386-linux-gnu/libstdc++.so.6 (0xb7861000)
+	libpthread.so.0 => /lib/i386-linux-gnu/libpthread.so.0 (0xb785c000)
+	librt.so.1 => /lib/i386-linux-gnu/librt.so.1 (0xb7857000)
+	libgcc_s.so.1 => /lib/i386-linux-gnu/libgcc_s.so.1 (0xb782e000)
