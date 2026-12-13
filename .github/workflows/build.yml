@@ -1,0 +1,48 @@
+name: Build L4D2 defibfix
+
+permissions:
+  contents: write
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  release:
+    types: [published]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container:
+      image: ghcr.io/alliedmodders/build-containers/debian11-clang22:latest
+      options: --user root
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Build L4D2
+        working-directory: src
+        run: make
+
+      - name: Upload L4D2 artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: l4d2_defibfix
+          path: src/l4d2_defibfix.tar.gz
+          retention-days: 30
+
+      - name: Attach L4D2 tarball to release
+        if: github.event_name == 'release'
+        uses: softprops/action-gh-release@v2
+        with:
+          files: src/l4d2_defibfix.tar.gz
+
+      - name: Add download links to release notes
+        if: github.event_name == 'release'
+        uses: softprops/action-gh-release@v2
+        with:
+          append_body: true
+          body: |
+            ## Download links
+            - L4D2: https://github.com/${{ github.repository }}/releases/download/${{ github.event.release.tag_name }}/l4d2_defibfix.tar.gz
