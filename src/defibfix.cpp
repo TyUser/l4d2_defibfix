@@ -269,8 +269,8 @@ DETOUR_DECL_STATIC1(HxDeathModel, CBaseEntity *, void *, bplayer)
 
 		if (pColl)
 		{
-			Vector PlayerOrigin = pColl->GetCollisionOrigin();
-			CBaseEntity__SetAbsOrigin(result, &PlayerOrigin);
+			Vector playerOrigin = pColl->GetCollisionOrigin();
+			CBaseEntity__SetAbsOrigin(result, &playerOrigin);
 
 #if HX_LOG
 			g_pSM->LogMessage(myself, "HxDeathModel: origin (client=%d)", client);

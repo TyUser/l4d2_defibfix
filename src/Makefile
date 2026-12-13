@@ -20,22 +20,22 @@ HX_BUILD = build_l4d2
 export LC_ALL = C
 
 HX_INCLUDE = -I. \
-  -I$(HX_SDK)/public \
-  -I$(HX_SDK)/public/tier0 \
-  -I$(HX_SDK)/public/tier1 \
-  -I$(HX_SDK)/public/engine \
-  -I$(HX_SDK)/public/mathlib \
-  -I$(HX_SDK)/public/vstdlib \
-  -I$(HX_SDK)/public/game/server \
-  -I$(HX_SDK)/public/appframework \
-  -I$(HX_METAMOD)/core \
-  -I$(HX_METAMOD)/core/sourcehook \
-  -I$(HX_SOURCEMOD)/public \
-  -I$(HX_SOURCEMOD)/public/jit \
-  -I$(HX_SOURCEMOD)/public/amtl \
-  -I$(HX_SOURCEMOD)/public/jit/x86 \
-  -I$(HX_SOURCEMOD)/public/amtl/amtl \
-  -I$(HX_SOURCEMOD)/sourcepawn/include
+  -isystem $(HX_SDK)/public \
+  -isystem $(HX_SDK)/public/tier0 \
+  -isystem $(HX_SDK)/public/tier1 \
+  -isystem $(HX_SDK)/public/engine \
+  -isystem $(HX_SDK)/public/mathlib \
+  -isystem $(HX_SDK)/public/vstdlib \
+  -isystem $(HX_SDK)/public/game/server \
+  -isystem $(HX_SDK)/public/appframework \
+  -isystem $(HX_METAMOD)/core \
+  -isystem $(HX_METAMOD)/core/sourcehook \
+  -isystem $(HX_SOURCEMOD)/public \
+  -isystem $(HX_SOURCEMOD)/public/jit \
+  -isystem $(HX_SOURCEMOD)/public/amtl \
+  -isystem $(HX_SOURCEMOD)/public/jit/x86 \
+  -isystem $(HX_SOURCEMOD)/public/amtl/amtl \
+  -isystem $(HX_SOURCEMOD)/sourcepawn/include
 
 HX_COMMON_FLAGS = -m32 \
   -march=core2 \
@@ -58,22 +58,7 @@ HX_FLAGS = -std=c++17 \
   -fno-threadsafe-statics \
   -Wall \
   -Werror \
-  -Wno-uninitialized \
-  -Wno-sign-compare \
-  -Wno-unused \
-  -Wno-switch \
-  -Wno-unknown-pragmas \
-  -Wno-dangling-else \
-  -Wno-implicit-int-float-conversion \
-  -Wno-tautological-overlap-compare \
-  -Wno-ordered-compare-function-pointers \
-  -Wno-non-virtual-dtor \
-  -Wno-delete-non-virtual-dtor \
-  -Wno-overloaded-virtual \
-  -Wno-inconsistent-missing-override \
-  -Wno-register \
   -Wno-implicit-exception-spec-mismatch \
-  -Wno-expansion-to-defined \
   -D_LINUX \
   -DLINUX \
   -DPOSIX \
