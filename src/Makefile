@@ -14,8 +14,8 @@ HX_SOURCEMOD = ../sourcemod-1.12
 #	defibfix.ext.so
 ##
 
-CC       = clang
-CXX      = clang++
+CC       ?= clang
+CXX      ?= clang++
 HX_BUILD = build_l4d2
 export LC_ALL = C
 
