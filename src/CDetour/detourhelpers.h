@@ -58,7 +58,7 @@ struct patch_t
 		patch[0] = 0;
 		bytes = 0;
 	}
-	unsigned char patch[32];
+	unsigned char patch[32] = {0};
 	size_t bytes;
 };
 
@@ -81,10 +81,10 @@ inline void ProtectMemory(void *addr, int length, int prot)
 		page = 4096;
 	}
 
-	intptr_t start = (intptr_t)addr & ~(page - 1);
-	intptr_t end = (((intptr_t)addr + length - 1) & ~(page - 1)) + page;
+	intptr_t start = reinterpret_cast<intptr_t>(addr) & ~(page - 1);
+	intptr_t end = ((reinterpret_cast<intptr_t>(addr) + length - 1) & ~(page - 1)) + page;
 
-	if (mprotect((void *)start, (size_t)(end - start), prot) == -1)
+	if (mprotect(reinterpret_cast<void *>(start), static_cast<size_t>(end - start), prot) == -1)
 	{
 		fprintf(stderr, "CDetour: mprotect failed: %s\n", strerror(errno));
 	}
@@ -94,7 +94,7 @@ inline void ProtectMemory(void *addr, int length, int prot)
 
 inline void SetMemPatchable(void *address, size_t size)
 {
-	ProtectMemory(address, (int)size, PAGE_EXECUTE_READWRITE);
+	ProtectMemory(address, static_cast<int>(size), PAGE_EXECUTE_READWRITE);
 }
 
 inline void PatchRelJump32(unsigned char *target, void *callback)
@@ -102,7 +102,7 @@ inline void PatchRelJump32(unsigned char *target, void *callback)
 	SetMemPatchable(target, 5);
 
 	target[0] = 0xE9;
-	*(int32_t *)(&target[1]) = (int32_t)((unsigned char *)callback - (target + 5));
+	*reinterpret_cast<int32_t *>(&target[1]) = static_cast<int32_t>(reinterpret_cast<unsigned char *>(callback) - (target + 5));
 }
 
 inline void PatchAbsJump64(unsigned char *target, void *callback)
@@ -112,11 +112,11 @@ inline void PatchAbsJump64(unsigned char *target, void *callback)
 	SetMemPatchable(target, 14);
 
 	target[i++] = 0x68;
-	*(int32_t *)(&target[i]) = (int32_t)(int64_t)callback;
+	*reinterpret_cast<int32_t *>(&target[i]) = static_cast<int32_t>(reinterpret_cast<int64_t>(callback));
 	i += 4;
 	{
-		int32_t low32 = (int32_t)(int64_t)callback;
-		int32_t wantHi = (int32_t)((int64_t)callback >> 32);
+		int32_t low32 = static_cast<int32_t>(reinterpret_cast<int64_t>(callback));
+		int32_t wantHi = static_cast<int32_t>(reinterpret_cast<int64_t>(callback) >> 32);
 		int32_t pushHi = (low32 < 0) ? -1 : 0;
 
 		if (wantHi != pushHi)
@@ -125,7 +125,7 @@ inline void PatchAbsJump64(unsigned char *target, void *callback)
 			target[i++] = 0x44; /* modrm: mod=01, reg=0, rm=100 */
 			target[i++] = 0x24; /* sib: base=esp, index=noscale */
 			target[i++] = 0x04; /* disp8 */
-			*(int32_t *)(&target[i]) = wantHi;
+			*reinterpret_cast<int32_t *>(&target[i]) = wantHi;
 			i += 4;
 		}
 	}
@@ -155,7 +155,7 @@ inline void DoGatePatch(unsigned char *target, void *callback)
 
 inline void ApplyPatch(void *address, int offset, const patch_t *patch, patch_t *restore)
 {
-	unsigned char *addr = (unsigned char *)address + offset;
+	unsigned char *addr = static_cast<unsigned char *>(address) + offset;
 	SetMemPatchable(addr, patch->bytes);
 
 	if (restore)

@@ -128,9 +128,9 @@ bool CDetour::IsEnabled()
 static size_t GetGatePatchSize(void *detour_address, void *detour_callback)
 {
 #if !HX_ASM_I386
-	int64_t diff = (int64_t)(intptr_t)detour_callback -
-				   ((int64_t)(intptr_t)detour_address + 5);
-	int32_t upperBits = (int32_t)(diff >> 32);
+	int64_t diff = reinterpret_cast<int64_t>(detour_callback) -
+				   (reinterpret_cast<int64_t>(detour_address) + 5);
+	int32_t upperBits = static_cast<int32_t>(diff >> 32);
 
 	return (upperBits == 0 || upperBits == -1) ? 5 : 14;
 #else
@@ -177,11 +177,11 @@ bool CDetour::CreateDetour()
 	}
 
 	size_t gateSize = GetGatePatchSize(detour_address, detour_callback);
-	size_t required = (gateSize > (size_t)(OP_JMP_SIZE + 1))
+	size_t required = (gateSize > static_cast<size_t>(OP_JMP_SIZE + 1))
 						  ? gateSize
-						  : (size_t)(OP_JMP_SIZE + 1);
+						  : static_cast<size_t>(OP_JMP_SIZE + 1);
 
-	int len = copy_bytes((unsigned char *)detour_address, NULL, (int)required);
+	int len = copy_bytes(static_cast<unsigned char *>(detour_address), NULL, static_cast<int>(required));
 
 	if (len <= 0)
 	{
@@ -190,18 +190,18 @@ bool CDetour::CreateDetour()
 		return false;
 	}
 
-	if (len < (int)gateSize)
+	if (len < static_cast<int>(gateSize))
 	{
 		g_pSM->LogError(myself, "short %s: %d<%d",
-						signame ? signame : "direct", len, (int)gateSize);
+						signame ? signame : "direct", len, static_cast<int>(gateSize));
 		return false;
 	}
 
-	detour_restore.bytes = (size_t)len;
+	detour_restore.bytes = static_cast<size_t>(len);
 
 	for (size_t i = 0; i < detour_restore.bytes; i++)
 	{
-		detour_restore.patch[i] = ((unsigned char *)detour_address)[i];
+		detour_restore.patch[i] = (static_cast<unsigned char *>(detour_address))[i];
 	}
 
 	size_t CodeSize = detour_restore.bytes + OP_JMP_ABS_SIZE;
@@ -214,9 +214,9 @@ bool CDetour::CreateDetour()
 	}
 
 	spengine->SetReadWrite(detour_trampoline);
-	unsigned char *out = (unsigned char *)detour_trampoline;
+	unsigned char *out = static_cast<unsigned char *>(detour_trampoline);
 
-	if (copy_bytes((unsigned char *)detour_address, out, (int)required) != len)
+	if (copy_bytes(static_cast<unsigned char *>(detour_address), out, static_cast<int>(required)) != len)
 	{
 		spengine->FreePageMemory(detour_trampoline);
 		detour_trampoline = NULL;
@@ -225,7 +225,7 @@ bool CDetour::CreateDetour()
 	}
 
 	unsigned char *retSlot = out + detour_restore.bytes;
-	unsigned char *retTarget = (unsigned char *)detour_address + detour_restore.bytes;
+	unsigned char *retTarget = static_cast<unsigned char *>(detour_address) + detour_restore.bytes;
 
 	if (inject_jmp(retSlot, retTarget) == -1)
 	{
@@ -256,7 +256,7 @@ void CDetour::EnableDetour()
 {
 	if (!detoured)
 	{
-		DoGatePatch((unsigned char *)detour_address, detour_callback);
+		DoGatePatch(static_cast<unsigned char *>(detour_address), detour_callback);
 		detoured = true;
 	}
 }

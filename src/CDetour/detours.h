@@ -165,11 +165,10 @@
 	ret (name##Class::*name##Class::name##_Actual)(p1type, p2type, p3type, p4type, p5type, p6type, p7type, p8type) = NULL;                                             \
 	ret name##Class::name(p1type p1name, p2type p2name, p3type p3name, p4type p4name, p5type p5name, p6type p6name, p7type p7name, p8type p8name)
 
-#define GET_MEMBER_CALLBACK(name) (void *)GetCodeAddress(&name##Class::name)
-#define GET_MEMBER_TRAMPOLINE(name) (void **)(&name##Class::name##_Actual)
-
-#define GET_STATIC_CALLBACK(name) (void *)&name
-#define GET_STATIC_TRAMPOLINE(name) (void **)&name##_Actual
+#define GET_MEMBER_CALLBACK(name) reinterpret_cast<void *>(GetCodeAddress(&name##Class::name))
+#define GET_MEMBER_TRAMPOLINE(name) reinterpret_cast<void **>(&name##Class::name##_Actual)
+#define GET_STATIC_CALLBACK(name) reinterpret_cast<void *>(&name)
+#define GET_STATIC_TRAMPOLINE(name) reinterpret_cast<void **>(&name##_Actual)
 
 #define DETOUR_CREATE_MEMBER(name, gamedata) CDetourManager::CreateDetour(GET_MEMBER_CALLBACK(name), GET_MEMBER_TRAMPOLINE(name), gamedata);
 #define DETOUR_CREATE_STATIC(name, gamedata) CDetourManager::CreateDetour(GET_STATIC_CALLBACK(name), GET_STATIC_TRAMPOLINE(name), gamedata);
@@ -181,7 +180,7 @@ typedef void (GenericClass::*VoidFunc)();
 
 inline void *GetCodeAddr(VoidFunc mfp)
 {
-	return *(void **)&mfp;
+	return *reinterpret_cast<void **>(&mfp);
 }
 
 /**
